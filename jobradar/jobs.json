@@ -1,15 +1,10 @@
 {
-  "run_id": "ba193aed-002d-4a6d-a915-107774f33f99",
-  "updated_at": "2026-12-08T11:53:15+00:00",
-  "sources_ok": 6,
+  "run_id": "62e45ca0-1ba3-4572-b6d7-c3371be13a13",
+  "updated_at": "2026-12-25T13:47:45+00:00",
+  "sources_ok": 7,
   "sources_failed": [
     {
       "source": "zjhrss",
-      "error": "No candidate notices: check page structure, JS redirect or access restriction",
-      "kind": "CollectionError"
-    },
-    {
-      "source": "hikvision_cpp",
       "error": "No candidate notices: check page structure, JS redirect or access restriction",
       "kind": "CollectionError"
     },
@@ -35,7 +30,7 @@
     {
       "source": "zju_hr",
       "status": "ok",
-      "notices": 8
+      "notices": 3
     },
     {
       "source": "zjgsu_hr",
@@ -49,10 +44,8 @@
     },
     {
       "source": "hikvision_cpp",
-      "error": "No candidate notices: check page structure, JS redirect or access restriction",
-      "kind": "CollectionError",
-      "status": "failed",
-      "notices": 0
+      "status": "ok",
+      "notices": 1
     },
     {
       "source": "zju_iam",
@@ -67,7 +60,7 @@
     {
       "source": "nimte_portal",
       "status": "ok",
-      "notices": 13
+      "notices": 11
     },
     {
       "source": "cncico",
@@ -86,6 +79,807 @@
   ],
   "jobs": [
     {
+      "id": "3e5a79bcdfbb85d630ec",
+      "title": "浙江大学2026年技术专员岗位公开招聘拟录用人员公示（九）",
+      "url": "https://hr.zju.edu.cn/cn/2026/1224/c29598a3244606/page.htm",
+      "source": "浙江大学人力资源处",
+      "source_id": "zju_hr",
+      "score": 20,
+      "eligibility": "待核实",
+      "employment": "待核实",
+      "deadline": null,
+      "status": "待核实",
+      "listing": {},
+      "first_seen": "2026-12-25T13:47:45+00:00",
+      "last_seen": "2026-12-25T13:47:45+00:00",
+      "notice_type": "录用公示/考察",
+      "screening": {
+        "verdict": "明确不符合",
+        "reasons": [
+          "这是招聘流程通知，不是新的岗位报名公告（依据公告标题）",
+          "正文未识别到目标技术关键词，不能据此认定岗位不匹配"
+        ],
+        "unknown_fields": [
+          "employment",
+          "location",
+          "major",
+          "experience",
+          "graduate",
+          "deadline"
+        ],
+        "scope": "公告级初筛；尚未逐岗位核实，不输出明确符合"
+      },
+      "requirements_evidence": {
+        "employment": [],
+        "location": [],
+        "education": [
+          {
+            "text": "学历/学位",
+            "url": "https://hr.zju.edu.cn/cn/2026/1224/c29598a3244606/page.htm"
+          },
+          {
+            "text": "研究生/硕士",
+            "url": "https://hr.zju.edu.cn/cn/2026/1224/c29598a3244606/page.htm"
+          },
+          {
+            "text": "研究生/硕士",
+            "url": "https://hr.zju.edu.cn/cn/2026/1224/c29598a3244606/page.htm"
+          },
+          {
+            "text": "研究生/硕士",
+            "url": "https://hr.zju.edu.cn/cn/2026/1224/c29598a3244606/page.htm"
+          },
+          {
+            "text": "研究生/硕士",
+            "url": "https://hr.zju.edu.cn/cn/2026/1224/c29598a3244606/page.htm"
+          }
+        ],
+        "major": [],
+        "experience": [],
+        "graduate": [],
+        "deadline": [],
+        "technical": []
+      },
+      "technical_keywords": [],
+      "attachments": [],
+      "body_positions": [],
+      "conditions_status": "body_evidence_only",
+      "detail": {
+        "run_id": "62e45ca0-1ba3-4572-b6d7-c3371be13a13",
+        "status": "ok",
+        "url": "https://hr.zju.edu.cn/cn/2026/1224/c29598a3244606/page.htm",
+        "characters": 497,
+        "checked_at": "2026-12-25T13:47:51+00:00",
+        "rule_version": 2
+      }
+    },
+    {
+      "id": "79983197f8fc798dd004",
+      "title": "党委办公室、校长办公室科职岗位校内招聘...",
+      "url": "https://hr.zju.edu.cn/cn/2026/1225/c29048a3245593/page.htm",
+      "source": "浙江大学人力资源处",
+      "source_id": "zju_hr",
+      "score": 0,
+      "eligibility": "待核实",
+      "employment": "待核实",
+      "deadline": null,
+      "status": "待核实",
+      "listing": {},
+      "first_seen": "2026-12-25T13:47:45+00:00",
+      "last_seen": "2026-12-25T13:47:45+00:00",
+      "body_positions": [],
+      "attachments": [],
+      "notice_type": "校内招聘",
+      "detail": {
+        "status": "failed",
+        "error": "Redirected outside official article host or to login; authentication not attempted",
+        "checked_at": "2026-12-25T13:47:52+00:00"
+      },
+      "screening": {
+        "verdict": "需要人工核实",
+        "reasons": [
+          "本次正文获取失败，旧证据可能过时"
+        ],
+        "unknown_fields": [
+          "employment",
+          "location",
+          "education",
+          "major",
+          "experience",
+          "graduate",
+          "deadline"
+        ]
+      }
+    },
+    {
+      "id": "f93f80977f2aacb24917",
+      "title": "磁性材料博士后",
+      "url": "https://job.nimte.ac.cn/system/userInfo/positionInfo?id=2135213489703407617&isDelivery=null",
+      "source": "中国科学院宁波材料所招聘门户",
+      "source_id": "nimte_portal",
+      "score": 0,
+      "eligibility": "待核实",
+      "employment": "待核实",
+      "deadline": "2027-01-31",
+      "status": "待核实",
+      "listing": {},
+      "first_seen": "2026-12-25T13:47:45+00:00",
+      "last_seen": "2026-12-25T13:47:45+00:00",
+      "notice_type": "招聘公告",
+      "screening": {
+        "verdict": "需要人工核实",
+        "reasons": [
+          "正文未识别到目标技术关键词，不能据此认定岗位不匹配",
+          "正文提到博士；需核对各岗位学历，不能排除整份公告"
+        ],
+        "unknown_fields": [
+          "employment",
+          "experience",
+          "graduate"
+        ],
+        "scope": "公告级初筛；尚未逐岗位核实，不输出明确符合"
+      },
+      "requirements_evidence": {
+        "employment": [],
+        "location": [
+          {
+            "text": "| 工作地点",
+            "url": "https://job.nimte.ac.cn/system/userInfo/positionInfo?id=2135213489703407617&isDelivery=null"
+          }
+        ],
+        "education": [
+          {
+            "text": "磁性材料博士后 招聘人数：1人",
+            "url": "https://job.nimte.ac.cn/system/userInfo/positionInfo?id=2135213489703407617&isDelivery=null"
+          },
+          {
+            "text": "| 学历",
+            "url": "https://job.nimte.ac.cn/system/userInfo/positionInfo?id=2135213489703407617&isDelivery=null"
+          },
+          {
+            "text": "| 博士",
+            "url": "https://job.nimte.ac.cn/system/userInfo/positionInfo?id=2135213489703407617&isDelivery=null"
+          },
+          {
+            "text": "博士后",
+            "url": "https://job.nimte.ac.cn/system/userInfo/positionInfo?id=2135213489703407617&isDelivery=null"
+          },
+          {
+            "text": "1. 取得博士学位，年龄在35周岁以下，身心健康，具有良好的学术道德和团队协作精神；",
+            "url": "https://job.nimte.ac.cn/system/userInfo/positionInfo?id=2135213489703407617&isDelivery=null"
+          }
+        ],
+        "major": [
+          {
+            "text": "| 材料学相关专业",
+            "url": "https://job.nimte.ac.cn/system/userInfo/positionInfo?id=2135213489703407617&isDelivery=null"
+          }
+        ],
+        "experience": [],
+        "graduate": [],
+        "deadline": [
+          {
+            "text": "发布日期：2026-12-22 |截止日期：2027-01-31特种磁性材料应用技术团队",
+            "url": "https://job.nimte.ac.cn/system/userInfo/positionInfo?id=2135213489703407617&isDelivery=null"
+          }
+        ],
+        "technical": []
+      },
+      "technical_keywords": [],
+      "attachments": [],
+      "body_positions": [
+        {
+          "url": "https://job.nimte.ac.cn/system/userInfo/positionInfo?id=2135213489703407617&isDelivery=null",
+          "section": "官方单岗位详情",
+          "fields": {
+            "name": "磁性材料博士后",
+            "requirements": "已投递\n磁性材料博士后 招聘人数：1人\n发布日期：2026-12-22 |截止日期：2027-01-31特种磁性材料应用技术团队\n申请岗位\n基础信息\n| 工作类别\n| 招聘领域\n| 学历\n| 专业\n| 工作地点\n| 科研\n| 材料技术\n| 博士\n| 材料学相关专业\n| 宁波前湾新区\n博士后\n研究方向\n磁性材料\n岗位职责\n1. 新型永磁材料、磁性材料研究与探索；\n2. 高性能永磁材料关键制备技术；\n3. 永磁材料产业化技术开发；\n4. 协助团队进行项目申报与实施，并参与现有项目的执行。\n任职要求\n1. 取得博士学位，年龄在35周岁以下，身心健康，具有良好的学术道德和团队协作精神；\n2. 具备独立开展科研工作与解决问题的能力，并能撰写专业研究报告；\n3. 工作积极主动，具有永磁材料制备经验者优先；\n4. 具有扎实的专业理论基础和突出的实验动手能力，在国际学术期刊发表过相关论文。\n部门/团队介绍\n特种磁性材料应用技术团队面向国家战略发展需求，主要围绕磁性材料及器件在尖端领域应用的核心科学问题、批量化制备技术问题、核心装备、工艺和应用技术开展全链条创新研究，重点开展低剩磁温度系数永磁材料、高性能高稳定性永磁材料、高性能软磁器件、高温高性能永磁材料、结构紧凑型辐射/多极整体永磁环等先进磁性材料及器件的研制和小批量生产。先后承担多项国家重点研发计划、省市重大攻关、国内外知名企业委托开发等项目，取得了系列的科研创新成果，打破了多项先进磁性材料与器件应用的技术壁垒，为我国尖端领域用先进磁性材料材料与器件提供持续支撑。\n联系方式\n联系人：特种磁性材料应用技术团队 王凤青\n电 话：0574-86685142\n邮 箱：wangfengqing@nimte.ac.cn",
+            "education": "磁性材料博士后 招聘人数：1人"
+          },
+          "screening": {
+            "verdict": "明确不符合",
+            "priority": "普通核实",
+            "reasons": [
+              "本行学历要求为博士，与已知硕士学历不符"
+            ]
+          }
+        }
+      ],
+      "conditions_status": "parsed_roles",
+      "detail": {
+        "run_id": "62e45ca0-1ba3-4572-b6d7-c3371be13a13",
+        "status": "ok",
+        "url": "https://job.nimte.ac.cn/system/userInfo/positionInfo?id=2135213489703407617&isDelivery=null",
+        "characters": 734,
+        "checked_at": "2026-12-25T13:47:53+00:00",
+        "rule_version": 2
+      }
+    },
+    {
+      "id": "4317e6967bd7759a1050",
+      "title": "关于浙江大学2027年专职辅导员、行政专员和技术专员招聘线上初试...",
+      "url": "https://hr.zju.edu.cn/cn/2026/1214/c29598a3238234/page.htm",
+      "source": "浙江大学人力资源处",
+      "source_id": "zju_hr",
+      "score": 20,
+      "eligibility": "待核实",
+      "employment": "待核实",
+      "deadline": null,
+      "status": "待核实",
+      "listing": {},
+      "first_seen": "2026-12-16T12:00:04+00:00",
+      "last_seen": "2026-12-22T12:11:43+00:00",
+      "notice_type": "招聘公告",
+      "screening": {
+        "verdict": "需要人工核实",
+        "reasons": [
+          "本次正文获取失败，旧证据可能过时"
+        ],
+        "unknown_fields": [
+          "employment",
+          "location",
+          "education",
+          "major",
+          "experience",
+          "graduate",
+          "deadline"
+        ]
+      },
+      "requirements_evidence": {
+        "employment": [],
+        "location": [],
+        "education": [],
+        "major": [],
+        "experience": [],
+        "graduate": [],
+        "deadline": [],
+        "technical": []
+      },
+      "technical_keywords": [],
+      "attachments": [],
+      "body_positions": [],
+      "conditions_status": "body_evidence_only",
+      "detail": {
+        "status": "failed",
+        "error": "Not observed in this batch list window; detail not re-requested",
+        "checked_at": "2026-12-25T13:47:54+00:00"
+      }
+    },
+    {
+      "id": "43ed9b85b9512e8153d1",
+      "title": "浙江大学机械工程学院专职研究员招聘公告",
+      "url": "https://hr.zju.edu.cn/cn/2026/1211/c29048a3237870/page.htm",
+      "source": "浙江大学人力资源处",
+      "source_id": "zju_hr",
+      "score": 20,
+      "eligibility": "待核实",
+      "employment": "待核实",
+      "deadline": "2027-06-30",
+      "status": "待核实",
+      "listing": {},
+      "first_seen": "2026-12-16T12:00:04+00:00",
+      "last_seen": "2026-12-25T13:47:45+00:00",
+      "notice_type": "招聘公告",
+      "screening": {
+        "verdict": "需要人工核实",
+        "reasons": [
+          "正文出现技术相关词：计算机、工业软件；需核对具体岗位",
+          "正文提到博士；需核对各岗位学历，不能排除整份公告"
+        ],
+        "unknown_fields": [
+          "location",
+          "graduate"
+        ],
+        "scope": "公告级初筛；尚未逐岗位核实，不输出明确符合"
+      },
+      "requirements_evidence": {
+        "employment": [
+          {
+            "text": "1. 专职研究员岗位纳入事业编制管理，工资和福利待遇按学校相关政策执行，按国家规定缴纳社保与公积金。",
+            "url": "https://hr.zju.edu.cn/cn/2026/1211/c29048a3237870/page.htm"
+          }
+        ],
+        "location": [],
+        "education": [
+          {
+            "text": "2. 年龄一般不超过38周岁；具有海内外高水平高校或科研机构博士研究生学历学位，学科背景为机械工程、力学等相关学科。",
+            "url": "https://hr.zju.edu.cn/cn/2026/1211/c29048a3237870/page.htm"
+          },
+          {
+            "text": "4. 具备较强的科研创新能力与中英文写作能力，发表过高水平学术论文，或拥有工程样机等代表性成果；具有博士后工作经历者优先。",
+            "url": "https://hr.zju.edu.cn/cn/2026/1211/c29048a3237870/page.htm"
+          }
+        ],
+        "major": [
+          {
+            "text": "浙江大学机械工程学科始建于1911年，是我国最早开展机械科学研究和人才培养的学科之一，1927年建立机械工程学系，2014年由机械工程学系更名为机械工程学院。学院建有流体动力基础件与机电系统全国重点实验室、计算机辅助设计与图形学国家重点实验室（共建）、国家电液控制工程技术研究中心，以及航空制造技术及高端装备教育部重点实验室等省部级平台，并汇聚了一支以路甬祥院士为学科学术领导人，谭建荣院士、杨华勇院士为学科带头人的高水平师资队伍。获评教育部首批“三全育人”综合改革试点院（系）、全国教育系统先进集体、全国党建工作标杆院系、全国高校黄大年式教师团队、全国工人先锋号等荣誉。面向制造强国战略，学院以国家“双一流”建设学科为牵引，着力打造具有浙大特色的世界一流机械工程学科，锻造支撑高端装备自主可控和新质生产力发展的战略科技力量。为加强学科人才队伍建设，推进重大科研任务实施，现面向海内外公开招聘专职研究员若干名，诚邀优秀青年人才加盟。有关事项公告如下：",
+            "url": "https://hr.zju.edu.cn/cn/2026/1211/c29048a3237870/page.htm"
+          }
+        ],
+        "experience": [
+          {
+            "text": "4. 具备较强的科研创新能力与中英文写作能力，发表过高水平学术论文，或拥有工程样机等代表性成果；具有博士后工作经历者优先。",
+            "url": "https://hr.zju.edu.cn/cn/2026/1211/c29048a3237870/page.htm"
+          },
+          {
+            "text": "1. 个人中英文详细简历，包含基本情况、教育经历、工作经历、科研项目、发表论文、授权专利、软件著作权及获奖情况等。",
+            "url": "https://hr.zju.edu.cn/cn/2026/1211/c29048a3237870/page.htm"
+          }
+        ],
+        "graduate": [],
+        "deadline": [
+          {
+            "text": "报名截止日期：2027年6月30日",
+            "url": "https://hr.zju.edu.cn/cn/2026/1211/c29048a3237870/page.htm"
+          }
+        ],
+        "technical": [
+          {
+            "text": "浙江大学机械工程学科始建于1911年，是我国最早开展机械科学研究和人才培养的学科之一，1927年建立机械工程学系，2014年由机械工程学系更名为机械工程学院。学院建有流体动力基础件与机电系统全国重点实验室、计算机辅助设计与图形学国家重点实验室（共建）、国家电液控制工程技术研究中心，以及航空制造技术及高端装备教育部重点实验室等省部级平台，并汇聚了一支以路甬祥院士为学科学术领导人，谭建荣院士、杨华勇院士为学科带头人的高水平师资队伍。获评教育部首批“三全育人”综合改革试点院（系）、全国教育系统先进集体、全国党建工作标杆院系、全国高校黄大年式教师团队、全国工人先锋号等荣誉。面向制造强国战略，学院以国家“双一流”建设学科为牵引，着力打造具有浙大特色的世界一流机械工程学科，锻造支撑高端装备自主可控和新质生产力发展的战略科技力量。为加强学科人才队伍建设，推进重大科研任务实施，现面向海内外公开招聘专职研究员若干名，诚邀优秀青年人才加盟。有关事项公告如下：",
+            "url": "https://hr.zju.edu.cn/cn/2026/1211/c29048a3237870/page.htm"
+          },
+          {
+            "text": "围绕数字化设计与仿真、可智能设计、装备数字孪生、可靠性与运维、工业软件等方向，开展重大装备创新设计、可靠性设计与优化方法研究。",
+            "url": "https://hr.zju.edu.cn/cn/2026/1211/c29048a3237870/page.htm"
+          }
+        ]
+      },
+      "technical_keywords": [
+        "计算机",
+        "工业软件"
+      ],
+      "attachments": [],
+      "body_positions": [],
+      "conditions_status": "body_evidence_only",
+      "detail": {
+        "run_id": "62e45ca0-1ba3-4572-b6d7-c3371be13a13",
+        "status": "ok",
+        "url": "https://hr.zju.edu.cn/cn/2026/1211/c29048a3237870/page.htm",
+        "characters": 1761,
+        "checked_at": "2026-12-25T13:47:55+00:00",
+        "rule_version": 2
+      }
+    },
+    {
+      "id": "e8ddb4f506676ee314b6",
+      "title": "复合材料专业博士后",
+      "url": "https://job.nimte.ac.cn/system/userInfo/positionInfo?id=2131321891307425793&isDelivery=null",
+      "source": "中国科学院宁波材料所招聘门户",
+      "source_id": "nimte_portal",
+      "score": 0,
+      "eligibility": "待核实",
+      "employment": "待核实",
+      "deadline": "2027-12-10",
+      "status": "待核实",
+      "listing": {},
+      "first_seen": "2026-12-16T12:00:04+00:00",
+      "last_seen": "2026-12-25T13:47:45+00:00",
+      "notice_type": "招聘公告",
+      "screening": {
+        "verdict": "需要人工核实",
+        "reasons": [
+          "正文未识别到目标技术关键词，不能据此认定岗位不匹配",
+          "正文提到博士；需核对各岗位学历，不能排除整份公告"
+        ],
+        "unknown_fields": [
+          "employment",
+          "experience",
+          "graduate"
+        ],
+        "scope": "公告级初筛；尚未逐岗位核实，不输出明确符合"
+      },
+      "requirements_evidence": {
+        "employment": [],
+        "location": [
+          {
+            "text": "| 工作地点",
+            "url": "https://job.nimte.ac.cn/system/userInfo/positionInfo?id=2131321891307425793&isDelivery=null"
+          }
+        ],
+        "education": [
+          {
+            "text": "复合材料专业博士后 招聘人数：若干人",
+            "url": "https://job.nimte.ac.cn/system/userInfo/positionInfo?id=2131321891307425793&isDelivery=null"
+          },
+          {
+            "text": "| 学历",
+            "url": "https://job.nimte.ac.cn/system/userInfo/positionInfo?id=2131321891307425793&isDelivery=null"
+          },
+          {
+            "text": "| 博士",
+            "url": "https://job.nimte.ac.cn/system/userInfo/positionInfo?id=2131321891307425793&isDelivery=null"
+          },
+          {
+            "text": "复合材料 博士后",
+            "url": "https://job.nimte.ac.cn/system/userInfo/positionInfo?id=2131321891307425793&isDelivery=null"
+          },
+          {
+            "text": "1、能够全职从事博士后研究工作，身心健康，具备良好的学术道德和团队协作精神。",
+            "url": "https://job.nimte.ac.cn/system/userInfo/positionInfo?id=2131321891307425793&isDelivery=null"
+          }
+        ],
+        "major": [
+          {
+            "text": "2. 材料成型与加工、纺织科学与工程、高分子材料与工程、材料科学与工程、力学、航空宇航科学与技术等相关专业，博士学历。",
+            "url": "https://job.nimte.ac.cn/system/userInfo/positionInfo?id=2131321891307425793&isDelivery=null"
+          }
+        ],
+        "experience": [],
+        "graduate": [],
+        "deadline": [
+          {
+            "text": "发布日期：2026-12-11 |截止日期：2027-12-10大科学装置专班",
+            "url": "https://job.nimte.ac.cn/system/userInfo/positionInfo?id=2131321891307425793&isDelivery=null"
+          }
+        ],
+        "technical": []
+      },
+      "technical_keywords": [],
+      "attachments": [],
+      "body_positions": [
+        {
+          "url": "https://job.nimte.ac.cn/system/userInfo/positionInfo?id=2131321891307425793&isDelivery=null",
+          "section": "官方单岗位详情",
+          "fields": {
+            "name": "复合材料专业博士后",
+            "requirements": "已投递\n复合材料专业博士后 招聘人数：若干人\n发布日期：2026-12-11 |截止日期：2027-12-10大科学装置专班\n申请岗位\n基础信息\n| 工作类别\n| 招聘领域\n| 学历\n| 专业\n| 工作地点\n| 支撑\n| 材料技术\n| 博士\n| 材料成型与加工、纺织科学与工程、高分子材料与工程、材料科学与\n| 宁波市\n复合材料 博士后\n研究方向\n岗位职责\n1. 配合团队开展相关平台项目建设任务，可独立负责以下任一方向研究与技术攻关工作：复合材料设计与制备、复合材料成型？、纤维/树脂界面调控？、结构-功能一体化设计等；\n2. 责任心强，具备良好的工程落地意识与团队协作能力，能够配合平台开展现场集成调试。\n3. 协助课题组进行项目申报与实施，并参与现有项目的执行。\n任职要求\n1、能够全职从事博士后研究工作，身心健康，具备良好的学术道德和团队协作精神。\n2. 材料成型与加工、纺织科学与工程、高分子材料与工程、材料科学与工程、力学、航空宇航科学与技术等相关专业，博士学历。\n3. 具备较强动手能力与问题分析能力，拥有良好的团队协作精神。\n4. 具有复合材料成型、加工与制造实际操作经验者优先。\n5. 具有扎实的专业理论基础和突出的实验动手能力，在国际学术期刊发表过相关论文。\n部门/团队介绍\n中国科学院宁波材料技术与工程研究所大科学装置专班紧扣国家重大战略需求，铸造高能X射线装置利器，揭示材料构件服役及制造过程中演变规律，为我国新材料、新装备的研发验证评价提供重要支撑。\n大科学装置专班由国家级顶尖人才领导，主要研究领域为极端条件材料科学、超快诊断技术、重大仪器装备及大科学装置。专班负责人曾主持国家自然科学基金重大仪器研制项目（部委推荐）、科技部国家重点研发计划项目等多项重大项目，在Phys. Rev. Lett.、PNAS、Nat. Commun.等期刊发表高水平论文400余篇，累计引用近万次，授权专利/软著50余项。\n联系方式\n联系人：大科学装置专班 董亚林\n电 话：19906588630\n邮 箱：dongyalin@nimte.ac.cn",
+            "education": "复合材料专业博士后 招聘人数：若干人"
+          },
+          "screening": {
+            "verdict": "明确不符合",
+            "priority": "普通核实",
+            "reasons": [
+              "本行学历要求为博士，与已知硕士学历不符"
+            ]
+          }
+        }
+      ],
+      "conditions_status": "parsed_roles",
+      "detail": {
+        "run_id": "62e45ca0-1ba3-4572-b6d7-c3371be13a13",
+        "status": "ok",
+        "url": "https://job.nimte.ac.cn/system/userInfo/positionInfo?id=2131321891307425793&isDelivery=null",
+        "characters": 879,
+        "checked_at": "2026-12-25T13:47:56+00:00",
+        "rule_version": 2
+      }
+    },
+    {
+      "id": "370b814f032c82bff3c3",
+      "title": "实验AI智能体方向博士后岗位",
+      "url": "https://job.nimte.ac.cn/system/userInfo/positionInfo?id=2130582510607040513&isDelivery=null",
+      "source": "中国科学院宁波材料所招聘门户",
+      "source_id": "nimte_portal",
+      "score": 0,
+      "eligibility": "待核实",
+      "employment": "待核实",
+      "deadline": "2027-12-01",
+      "status": "待核实",
+      "listing": {},
+      "first_seen": "2026-12-16T12:00:04+00:00",
+      "last_seen": "2026-12-25T13:47:45+00:00",
+      "notice_type": "招聘公告",
+      "screening": {
+        "verdict": "需要人工核实",
+        "reasons": [
+          "正文出现技术相关词：计算机；需核对具体岗位",
+          "正文提到博士；需核对各岗位学历，不能排除整份公告"
+        ],
+        "unknown_fields": [
+          "employment",
+          "experience",
+          "graduate"
+        ],
+        "scope": "公告级初筛；尚未逐岗位核实，不输出明确符合"
+      },
+      "requirements_evidence": {
+        "employment": [],
+        "location": [
+          {
+            "text": "| 工作地点",
+            "url": "https://job.nimte.ac.cn/system/userInfo/positionInfo?id=2130582510607040513&isDelivery=null"
+          }
+        ],
+        "education": [
+          {
+            "text": "实验AI智能体方向博士后岗位 招聘人数：若干人",
+            "url": "https://job.nimte.ac.cn/system/userInfo/positionInfo?id=2130582510607040513&isDelivery=null"
+          },
+          {
+            "text": "| 学历",
+            "url": "https://job.nimte.ac.cn/system/userInfo/positionInfo?id=2130582510607040513&isDelivery=null"
+          },
+          {
+            "text": "| 博士",
+            "url": "https://job.nimte.ac.cn/system/userInfo/positionInfo?id=2130582510607040513&isDelivery=null"
+          },
+          {
+            "text": "实验AI智能体 博士后",
+            "url": "https://job.nimte.ac.cn/system/userInfo/positionInfo?id=2130582510607040513&isDelivery=null"
+          },
+          {
+            "text": "1. AI大模型方法、材料信息学、自然语言处理或其他计算机相关方向学习或研究背景，博士学历。",
+            "url": "https://job.nimte.ac.cn/system/userInfo/positionInfo?id=2130582510607040513&isDelivery=null"
+          }
+        ],
+        "major": [
+          {
+            "text": "| 材料科学、计算机、控制等专业",
+            "url": "https://job.nimte.ac.cn/system/userInfo/positionInfo?id=2130582510607040513&isDelivery=null"
+          },
+          {
+            "text": "1. AI大模型方法、材料信息学、自然语言处理或其他计算机相关方向学习或研究背景，博士学历。",
+            "url": "https://job.nimte.ac.cn/system/userInfo/positionInfo?id=2130582510607040513&isDelivery=null"
+          }
+        ],
+        "experience": [],
+        "graduate": [],
+        "deadline": [
+          {
+            "text": "发布日期：2026-12-09 |截止日期：2027-12-01大科学装置专班",
+            "url": "https://job.nimte.ac.cn/system/userInfo/positionInfo?id=2130582510607040513&isDelivery=null"
+          }
+        ],
+        "technical": [
+          {
+            "text": "| 材料科学、计算机、控制等专业",
+            "url": "https://job.nimte.ac.cn/system/userInfo/positionInfo?id=2130582510607040513&isDelivery=null"
+          },
+          {
+            "text": "1. AI大模型方法、材料信息学、自然语言处理或其他计算机相关方向学习或研究背景，博士学历。",
+            "url": "https://job.nimte.ac.cn/system/userInfo/positionInfo?id=2130582510607040513&isDelivery=null"
+          }
+        ]
+      },
+      "technical_keywords": [
+        "计算机"
+      ],
+      "attachments": [],
+      "body_positions": [
+        {
+          "url": "https://job.nimte.ac.cn/system/userInfo/positionInfo?id=2130582510607040513&isDelivery=null",
+          "section": "官方单岗位详情",
+          "fields": {
+            "name": "实验AI智能体方向博士后岗位",
+            "requirements": "已投递\n实验AI智能体方向博士后岗位 招聘人数：若干人\n发布日期：2026-12-09 |截止日期：2027-12-01大科学装置专班\n申请岗位\n基础信息\n| 工作类别\n| 招聘领域\n| 学历\n| 专业\n| 工作地点\n| 支撑\n| 材料技术\n| 博士\n| 材料科学、计算机、控制等专业\n| 宁波市\n实验AI智能体 博士后\n研究方向\n岗位职责\n1.配合团队开展相关平台项目建设任务，可独立负责智能体开发、多智能体协作、基于AI的材料数据应用与材料数据库研究及相关技术攻关工作内容一项以上，有实际场景应用开发与验证经验者优先；\n2. 责任心强，具备良好的工程落地意识与团队协作能力，能够配合平台开展现场集成调试。\n任职要求\n1. AI大模型方法、材料信息学、自然语言处理或其他计算机相关方向学习或研究背景，博士学历。\n2.具备较强动手能力与问题分析能力，拥有良好的团队协作精神。\n3. 在国际学术期刊发表过相关论文或实现过具体场景应用者优先考虑。\n部门/团队介绍\n中国科学院宁波材料技术与工程研究所大科学装置专班紧扣国家重大战略需求，铸造高能X射线装置利器，揭示材料构件服役及制造过程中演变规律，为我国新材料、新装备的研发验证评价提供重要支撑。\n大科学装置专班由国家级顶尖人才领导，主要研究领域为极端条件材料科学、超快诊断技术、重大仪器装备及大科学装置。专班负责人曾主持国家自然科学基金重大仪器研制项目（部委推荐）、科技部国家重点研发计划项目等多项重大项目，在Phys.Rev.Lett.、PNAS、Nat.Commun.等期刊发表高水平论文400余篇，累计引用近万次，授权专利/软著50余项。\n联系方式\n联系人：大科学装置专班 董亚林\n电 话：19906588630\n邮 箱：dongyalin@nimte.ac.cn",
+            "education": "实验AI智能体方向博士后岗位 招聘人数：若干人"
+          },
+          "screening": {
+            "verdict": "明确不符合",
+            "priority": "普通核实",
+            "reasons": [
+              "本行学历要求为博士，与已知硕士学历不符"
+            ]
+          }
+        }
+      ],
+      "conditions_status": "parsed_roles",
+      "detail": {
+        "run_id": "62e45ca0-1ba3-4572-b6d7-c3371be13a13",
+        "status": "ok",
+        "url": "https://job.nimte.ac.cn/system/userInfo/positionInfo?id=2130582510607040513&isDelivery=null",
+        "characters": 758,
+        "checked_at": "2026-12-25T13:47:58+00:00",
+        "rule_version": 2
+      }
+    },
+    {
+      "id": "36fe579daa5149a7572d",
+      "title": "射线辐照方向博士后",
+      "url": "https://job.nimte.ac.cn/system/userInfo/positionInfo?id=2130583793208426498&isDelivery=null",
+      "source": "中国科学院宁波材料所招聘门户",
+      "source_id": "nimte_portal",
+      "score": 0,
+      "eligibility": "待核实",
+      "employment": "待核实",
+      "deadline": "2027-12-01",
+      "status": "待核实",
+      "listing": {},
+      "first_seen": "2026-12-16T12:00:04+00:00",
+      "last_seen": "2026-12-25T13:47:45+00:00",
+      "notice_type": "招聘公告",
+      "screening": {
+        "verdict": "需要人工核实",
+        "reasons": [
+          "正文未识别到目标技术关键词，不能据此认定岗位不匹配",
+          "正文提到博士；需核对各岗位学历，不能排除整份公告"
+        ],
+        "unknown_fields": [
+          "employment",
+          "experience",
+          "graduate"
+        ],
+        "scope": "公告级初筛；尚未逐岗位核实，不输出明确符合"
+      },
+      "requirements_evidence": {
+        "employment": [],
+        "location": [
+          {
+            "text": "| 工作地点",
+            "url": "https://job.nimte.ac.cn/system/userInfo/positionInfo?id=2130583793208426498&isDelivery=null"
+          }
+        ],
+        "education": [
+          {
+            "text": "射线辐照方向博士后 招聘人数：若干人",
+            "url": "https://job.nimte.ac.cn/system/userInfo/positionInfo?id=2130583793208426498&isDelivery=null"
+          },
+          {
+            "text": "| 学历",
+            "url": "https://job.nimte.ac.cn/system/userInfo/positionInfo?id=2130583793208426498&isDelivery=null"
+          },
+          {
+            "text": "| 博士",
+            "url": "https://job.nimte.ac.cn/system/userInfo/positionInfo?id=2130583793208426498&isDelivery=null"
+          },
+          {
+            "text": "射线辐照 博士后",
+            "url": "https://job.nimte.ac.cn/system/userInfo/positionInfo?id=2130583793208426498&isDelivery=null"
+          },
+          {
+            "text": "1. 材料科学、物理、化学、加速器、辐射防护与核安全等相关专业，博士学历。",
+            "url": "https://job.nimte.ac.cn/system/userInfo/positionInfo?id=2130583793208426498&isDelivery=null"
+          }
+        ],
+        "major": [
+          {
+            "text": "| 材料科学、物理、化学、加速器、辐射防护与核安全等相关专业",
+            "url": "https://job.nimte.ac.cn/system/userInfo/positionInfo?id=2130583793208426498&isDelivery=null"
+          },
+          {
+            "text": "1. 材料科学、物理、化学、加速器、辐射防护与核安全等相关专业，博士学历。",
+            "url": "https://job.nimte.ac.cn/system/userInfo/positionInfo?id=2130583793208426498&isDelivery=null"
+          }
+        ],
+        "experience": [],
+        "graduate": [],
+        "deadline": [
+          {
+            "text": "发布日期：2026-12-09 |截止日期：2027-12-01大科学装置专班",
+            "url": "https://job.nimte.ac.cn/system/userInfo/positionInfo?id=2130583793208426498&isDelivery=null"
+          }
+        ],
+        "technical": []
+      },
+      "technical_keywords": [],
+      "attachments": [],
+      "body_positions": [
+        {
+          "url": "https://job.nimte.ac.cn/system/userInfo/positionInfo?id=2130583793208426498&isDelivery=null",
+          "section": "官方单岗位详情",
+          "fields": {
+            "name": "射线辐照方向博士后",
+            "requirements": "已投递\n射线辐照方向博士后 招聘人数：若干人\n发布日期：2026-12-09 |截止日期：2027-12-01大科学装置专班\n申请岗位\n基础信息\n| 工作类别\n| 招聘领域\n| 学历\n| 专业\n| 工作地点\n| 支撑\n| 材料技术\n| 博士\n| 材料科学、物理、化学、加速器、辐射防护与核安全等相关专业\n| 宁波市\n射线辐照 博士后\n研究方向\n岗位职责\n1. 配合团队开展相关平台项目建设任务，可独立负责项目以下任一方向研究与技术攻关工作：射线辐照技术开发、辐照效应与损伤机理？、材料辐照改性与应用？、辐射模拟仿真等；\n2. 责任心强，具备良好的工程落地意识与团队协作能力，能够配合平台开展现场集成调试。\n任职要求\n1. 材料科学、物理、化学、加速器、辐射防护与核安全等相关专业，博士学历。\n2. 具备较强动手能力与问题分析能力，拥有良好的团队协作精神。\n3. 具有辐照设计和操作经验者优先。\n4、在国际学术期刊发表过相关论文。\n部门/团队介绍\n中国科学院宁波材料技术与工程研究所大科学装置专班紧扣国家重大战略需求，铸造高能X射线装置利器，揭示材料构件服役及制造过程中演变规律，为我国新材料、新装备的研发验证评价提供重要支撑。\n大科学装置专班由国家级顶尖人才领导，主要研究领域为极端条件材料科学、超快诊断技术、重大仪器装备及大科学装置。专班负责人曾主持国家自然科学基金重大仪器研制项目（部委推荐）、科技部国家重点研发计划项目等多项重大项目，在Phys.Rev.Lett.、PNAS、Nat.Commun.等期刊发表高水平论文400余篇，累计引用近万次，授权专利/软著50余项。\n联系方式\n联系人：大科学装置专班 董亚林\n电 话：19906588630\n邮 箱：dongyalin@nimte.ac.cn",
+            "education": "射线辐照方向博士后 招聘人数：若干人"
+          },
+          "screening": {
+            "verdict": "明确不符合",
+            "priority": "普通核实",
+            "reasons": [
+              "本行学历要求为博士，与已知硕士学历不符"
+            ]
+          }
+        }
+      ],
+      "conditions_status": "parsed_roles",
+      "detail": {
+        "run_id": "62e45ca0-1ba3-4572-b6d7-c3371be13a13",
+        "status": "ok",
+        "url": "https://job.nimte.ac.cn/system/userInfo/positionInfo?id=2130583793208426498&isDelivery=null",
+        "characters": 751,
+        "checked_at": "2026-12-25T13:47:59+00:00",
+        "rule_version": 2
+      }
+    },
+    {
+      "id": "37c04c74b6248209792e",
+      "title": "量子点配体工程、有机小分子合成、光电器件微纳加工研究方向博士后",
+      "url": "https://job.nimte.ac.cn/system/userInfo/positionInfo?id=2131371116657393666&isDelivery=null",
+      "source": "中国科学院宁波材料所招聘门户",
+      "source_id": "nimte_portal",
+      "score": 0,
+      "eligibility": "待核实",
+      "employment": "待核实",
+      "deadline": "2027-10-31",
+      "status": "待核实",
+      "listing": {},
+      "first_seen": "2026-12-16T12:00:04+00:00",
+      "last_seen": "2026-12-25T13:47:45+00:00",
+      "notice_type": "招聘公告",
+      "screening": {
+        "verdict": "需要人工核实",
+        "reasons": [
+          "正文未识别到目标技术关键词，不能据此认定岗位不匹配",
+          "正文提到博士；需核对各岗位学历，不能排除整份公告"
+        ],
+        "unknown_fields": [
+          "employment",
+          "experience",
+          "graduate"
+        ],
+        "scope": "公告级初筛；尚未逐岗位核实，不输出明确符合"
+      },
+      "requirements_evidence": {
+        "employment": [],
+        "location": [
+          {
+            "text": "| 工作地点",
+            "url": "https://job.nimte.ac.cn/system/userInfo/positionInfo?id=2131371116657393666&isDelivery=null"
+          }
+        ],
+        "education": [
+          {
+            "text": "量子点配体工程、有机小分子合成、光电器件微纳加工研究方向博士后 招聘人数：1人",
+            "url": "https://job.nimte.ac.cn/system/userInfo/positionInfo?id=2131371116657393666&isDelivery=null"
+          },
+          {
+            "text": "| 学历",
+            "url": "https://job.nimte.ac.cn/system/userInfo/positionInfo?id=2131371116657393666&isDelivery=null"
+          },
+          {
+            "text": "| 博士",
+            "url": "https://job.nimte.ac.cn/system/userInfo/positionInfo?id=2131371116657393666&isDelivery=null"
+          },
+          {
+            "text": "1. 专业背景：已获得或即将获得化学、材料、有机化学等相关专业博士学位。",
+            "url": "https://job.nimte.ac.cn/system/userInfo/positionInfo?id=2131371116657393666&isDelivery=null"
+          },
+          {
+            "text": "2. 核心要求：博士期间研究方向为有机小分子化学、光电材料等相关方向。具有扎实的有机小分子设计与合成背景者将作为重点优先考虑对象。",
+            "url": "https://job.nimte.ac.cn/system/userInfo/positionInfo?id=2131371116657393666&isDelivery=null"
+          }
+        ],
+        "major": [
+          {
+            "text": "| 材料、化学、物理、光电子等相关专业",
+            "url": "https://job.nimte.ac.cn/system/userInfo/positionInfo?id=2131371116657393666&isDelivery=null"
+          },
+          {
+            "text": "1. 专业背景：已获得或即将获得化学、材料、有机化学等相关专业博士学位。",
+            "url": "https://job.nimte.ac.cn/system/userInfo/positionInfo?id=2131371116657393666&isDelivery=null"
+          }
+        ],
+        "experience": [],
+        "graduate": [],
+        "deadline": [
+          {
+            "text": "发布日期：2026-12-11 |截止日期：2027-10-31先进纳米光电材料与器件团队",
+            "url": "https://job.nimte.ac.cn/system/userInfo/positionInfo?id=2131371116657393666&isDelivery=null"
+          }
+        ],
+        "technical": []
+      },
+      "technical_keywords": [],
+      "attachments": [],
+      "body_positions": [
+        {
+          "url": "https://job.nimte.ac.cn/system/userInfo/positionInfo?id=2131371116657393666&isDelivery=null",
+          "section": "官方单岗位详情",
+          "fields": {
+            "name": "量子点配体工程、有机小分子合成、光电器件微纳加工研究方向博士后",
+            "requirements": "已投递\n量子点配体工程、有机小分子合成、光电器件微纳加工研究方向博士后 招聘人数：1人\n发布日期：2026-12-11 |截止日期：2027-10-31先进纳米光电材料与器件团队\n申请岗位\n基础信息\n| 工作类别\n| 招聘领域\n| 学历\n| 专业\n| 工作地点\n| 科研\n| 材料技术\n| 博士\n| 材料、化学、物理、光电子等相关专业\n| 宁波前湾新区\n量子点、有机小分子合成、光电器件。\n研究方向\n1. 专业背景：已获得或即将获得化学、材料、有机化学等相关专业博士学位。\n2. 核心要求：博士期间研究方向为有机小分子化学、光电材料等相关方向。具有扎实的有机小分子设计与合成背景者将作为重点优先考虑对象。\n3. 科研能力：具有扎实的专业基础，具备独立开展科研的能力，并以第一作者身份发表过高水平SCI论文。\n4. 加分项：具有量子点配体调控研发或光电器件微纳图案化（如光刻、喷墨打印）经验者优先。\n5. 综合素质：具有良好的科研创新精神和独立思考能力，具备优秀的团队协作精神和沟通能力，中英文写作水平扎实。\n岗位职责\n1. 量子点配体设计与表界面工程：开展新型量子点配体设计研发与半导体纳米晶表界面工艺开发，以第一作者发表高水平SCI论文；\n2. 光电薄膜器件高精图案化：开展量子点及有机/无机复合薄膜光电器件的表面/界面高精度图案化技术开发（如直接光刻等）；\n3. 团队协作与指导。\n任职要求\n1、取得博士学位或即将取得博士学位；\n2、博士期间研究方向为光电子材料、物理、化学等量子点材料合成相关方向；\n3、在以上研究方向之一有出色的研究成果；\n4、具有浓厚科研兴趣、优秀的学习和交流能力、良好的团队协作精神；\n5、良好的学术和科研训练背景。\n部门/团队介绍\n中国科学院宁波材料技术与工程研究所先进纳米光电材料与器件团队在纳米材料、新型光电器件及量产工艺方面拥有坚实的理论基础与卓越成果，保持着在量子点材料和电致发光器件性能上的全球领先水平。\n1、顶尖学术产出：团队成果发表在 Nature Photonics (4篇)、Nature Communications (4篇)、Nature Nanotechnology (1篇)、Energy & Environmental Science (1篇)、Nano Today (1篇) 等国际顶级期刊，累计发表SCI论文150余篇；授权和申请专利1000余项（含国际专利50项）。\n2、豪华交叉背景：团队成员汇聚了来自美国佛罗里达大学、MIT、伯克利劳伦斯国家实验室、TCL工业研究院、中科院大学、北京协同创新研究院、中科大、巴塞罗那自治大学、日本长冈技术科学大学等国内外顶尖产学研机构的精英，专业互补性极强。\n3、产业化全链条：团队拥有多年的全球领先纳米材料开发与产业化经历，掌握量产工艺核心技术，承担多项国家及省部级重大研发项目，拥有多项国家、省市级人才荣誉。\n联系方式\n联系人：先进纳米光电材料与器件团队 章婷\n电 话：18994427607\n邮 箱：zhangting@nimte.ac.cn",
+            "education": "量子点配体工程、有机小分子合成、光电器件微纳加工研究方向博士后 招聘人数：1人"
+          },
+          "screening": {
+            "verdict": "明确不符合",
+            "priority": "普通核实",
+            "reasons": [
+              "本行学历要求为博士，与已知硕士学历不符"
+            ]
+          }
+        }
+      ],
+      "conditions_status": "parsed_roles",
+      "detail": {
+        "run_id": "62e45ca0-1ba3-4572-b6d7-c3371be13a13",
+        "status": "ok",
+        "url": "https://job.nimte.ac.cn/system/userInfo/positionInfo?id=2131371116657393666&isDelivery=null",
+        "characters": 1275,
+        "checked_at": "2026-12-25T13:48:00+00:00",
+        "rule_version": 2
+      }
+    },
+    {
       "id": "d5d3d1135c9d8cebdaa1",
       "title": "永磁材料方向博士后",
       "url": "https://job.nimte.ac.cn/system/userInfo/positionInfo?id=2130093517469679617&isDelivery=null",
@@ -98,7 +892,7 @@
       "status": "待核实",
       "listing": {},
       "first_seen": "2026-12-08T11:53:15+00:00",
-      "last_seen": "2026-12-08T11:53:15+00:00",
+      "last_seen": "2026-12-25T13:47:45+00:00",
       "notice_type": "招聘公告",
       "screening": {
         "verdict": "需要人工核实",
@@ -177,11 +971,11 @@
       ],
       "conditions_status": "parsed_roles",
       "detail": {
-        "run_id": "ba193aed-002d-4a6d-a915-107774f33f99",
+        "run_id": "62e45ca0-1ba3-4572-b6d7-c3371be13a13",
         "status": "ok",
         "url": "https://job.nimte.ac.cn/system/userInfo/positionInfo?id=2130093517469679617&isDelivery=null",
         "characters": 760,
-        "checked_at": "2026-12-08T11:53:21+00:00",
+        "checked_at": "2026-12-25T13:48:01+00:00",
         "rule_version": 2
       }
     },
@@ -198,20 +992,22 @@
       "status": "待核实",
       "listing": {},
       "first_seen": "2026-12-08T11:53:15+00:00",
-      "last_seen": "2026-12-08T11:53:15+00:00",
-      "notice_type": "招聘公告",
+      "last_seen": "2026-12-22T12:11:43+00:00",
+      "notice_type": "待核实",
       "screening": {
         "verdict": "需要人工核实",
         "reasons": [
-          "正文未识别到目标技术关键词，不能据此认定岗位不匹配",
-          "正文提到博士；需核对各岗位学历，不能排除整份公告"
+          "本次正文获取失败，旧证据可能过时"
         ],
         "unknown_fields": [
           "employment",
+          "location",
+          "education",
+          "major",
           "experience",
-          "graduate"
-        ],
-        "scope": "公告级初筛；尚未逐岗位核实，不输出明确符合"
+          "graduate",
+          "deadline"
+        ]
       },
       "requirements_evidence": {
         "employment": [],
@@ -261,32 +1057,12 @@
       },
       "technical_keywords": [],
       "attachments": [],
-      "body_positions": [
-        {
-          "url": "https://job.nimte.ac.cn/system/userInfo/positionInfo?id=2128055328944992257&isDelivery=null",
-          "section": "官方单岗位详情",
-          "fields": {
-            "name": "药物制剂材料与技术团队 医用高分子材料与生物功能界面等方向特别研究助理（含博士后）",
-            "requirements": "已投递\n药物制剂材料与技术团队 医用高分子材料与生物功能界面等方向特别研究助理（含博士后） 招聘人数：1人\n发布日期：2026-12-01 |截止日期：2027-11-30药物制剂材料与技术团队\n申请岗位\n基础信息\n| 工作类别\n| 招聘领域\n| 学历\n| 专业\n| 工作地点\n| 科研\n| 生物医学工程\n| 博士\n| 高分子化学与物理、高分子材料与工程、有机化学、材料科学与工程\n| 慈溪市\n药物制剂材料与技术\n医用高分子材料与生物功能界面等方向\n特别研究助理（含博士后）\n研究方向\n医用高分子材料与生物功能界面等方向\n岗位职责\n1、医用材料表面改性与功能界面构建： 利用表面活化、共价接枝、聚合物刷等技术，构建多功能生物界面，研究界面组成与结构的可控调节方法。\n2、生物学性能评价与作用机制研究： 开展材料抗菌性能、生物相容性、蛋白吸附、细胞黏附及成骨分化等研究。\n任职要求\n1.已取得或即将取得高分子化学与物理、高分子材料与工程、有机化学、材料科学与工程、生物医用材料、生物医学工程、生物工程、组织工程等相关专业博士学位；\n2、科研背景： 具有高分子材料设计与合成、医用材料表面改性、生物功能涂层、抗菌材料、骨修复材料或生物学性能评价等任一方向研究经验者优先。\n3、科研能力： 具有良好的科研素养、实验操作能力及英文文献阅读和写作能力；博士后应具备独立开展科研工作的能力，具有良好科研成果者优先。\n4、综合素质： 工作认真负责，具有良好的沟通协调能力、团队合作精神及科研创新意识，对生物医用材料研发及成果转化具有浓厚兴趣。\n部门/团队介绍\n中国科学院宁波材料所药物制剂材料与技术团队主要从事与人类老龄化疾病相关的药物制剂材料和技术的应用基础研究，研究方向包括抗菌高分子材料与制剂、高端缓控释材料与制剂、易服用口服制剂、功能化DNA纳米材料、高活性小分子药物和材料改性、单分散微纳皮肤制剂、智能医学信息处理与疾病诊疗等。目前，团队共有科研人员40多人，包括研究员3人、副研究员1人、博后和高级助理9人，硕博研究生30余人。\n联系方式\n联系人：药物制剂材料与技术团队 王炜\n电 话：18857416617\n邮 箱：wangwei1@nimte.ac.cn",
-            "education": "药物制剂材料与技术团队 医用高分子材料与生物功能界面等方向特别研究助理（含博士后） 招聘人数：1人"
-          },
-          "screening": {
-            "verdict": "明确不符合",
-            "priority": "普通核实",
-            "reasons": [
-              "本行学历要求为博士，与已知硕士学历不符"
-            ]
-          }
-        }
-      ],
+      "body_positions": [],
       "conditions_status": "parsed_roles",
       "detail": {
-        "run_id": "ba193aed-002d-4a6d-a915-107774f33f99",
-        "status": "ok",
-        "url": "https://job.nimte.ac.cn/system/userInfo/positionInfo?id=2128055328944992257&isDelivery=null",
-        "characters": 928,
-        "checked_at": "2026-12-08T11:53:22+00:00",
-        "rule_version": 2
+        "status": "failed",
+        "error": "Not observed in this batch list window; detail not re-requested",
+        "checked_at": "2026-12-25T13:48:01+00:00"
       }
     },
     {
@@ -303,19 +1079,21 @@
       "listing": {},
       "first_seen": "2026-12-08T11:53:15+00:00",
       "last_seen": "2026-12-08T11:53:15+00:00",
-      "notice_type": "招聘公告",
+      "notice_type": "待核实",
       "screening": {
         "verdict": "需要人工核实",
         "reasons": [
-          "正文未识别到目标技术关键词，不能据此认定岗位不匹配",
-          "正文提到博士；需核对各岗位学历，不能排除整份公告"
+          "本次正文获取失败，旧证据可能过时"
         ],
         "unknown_fields": [
           "employment",
+          "location",
+          "education",
+          "major",
           "experience",
-          "graduate"
-        ],
-        "scope": "公告级初筛；尚未逐岗位核实，不输出明确符合"
+          "graduate",
+          "deadline"
+        ]
       },
       "requirements_evidence": {
         "employment": [],
@@ -361,32 +1139,12 @@
       },
       "technical_keywords": [],
       "attachments": [],
-      "body_positions": [
-        {
-          "url": "https://job.nimte.ac.cn/system/userInfo/positionInfo?id=2128056180178989057&isDelivery=null",
-          "section": "官方单岗位详情",
-          "fields": {
-            "name": "药物制剂材料与技术团队 医用高分子材料与生物功能界面等方向高级助理",
-            "requirements": "已投递\n药物制剂材料与技术团队 医用高分子材料与生物功能界面等方向高级助理 招聘人数：1人\n发布日期：2026-12-01 |截止日期：2027-11-30药物制剂材料与技术团队\n申请岗位\n基础信息\n| 工作类别\n| 招聘领域\n| 学历\n| 专业\n| 工作地点\n| 科研\n| 生物医学工程\n| 硕士\n| 高分子化学与物理、高分子材料与工程、有机化学、材料科学与工程\n| 慈溪市\n药物制剂材料与技术\n医用高分子材料与生物功能界面等方向\n高级助理\n研究方向\n医用高分子材料与生物功能界面等方向\n岗位职责\n1、医用材料表面改性与功能界面构建： 利用表面活化、共价接枝、聚合物刷等技术，构建多功能生物界面，研究界面组成与结构的可控调节方法。\n2、生物学性能评价与作用机制研究： 开展材料抗菌性能、生物相容性、蛋白吸附、细胞黏附及成骨分化等研究。\n任职要求\n1.已取得或即将取得高分子化学与物理、高分子材料与工程、有机化学、材料科学与工程、生物医用材料、生物医学工程、生物工程、组织工程等相关专业硕士学位；\n2、科研背景： 具有高分子材料设计与合成、医用材料表面改性、生物功能涂层、抗菌材料、骨修复材料或生物学性能评价等任一方向研究经验者优先。\n3、科研能力： 具有良好的科研素养、实验操作能力及英文文献阅读和写作能力；博士后应具备独立开展科研工作的能力，具有良好科研成果者优先。\n4、综合素质： 工作认真负责，具有良好的沟通协调能力、团队合作精神及科研创新意识，对生物医用材料研发及成果转化具有浓厚兴趣。\n部门/团队介绍\n中国科学院宁波材料所药物制剂材料与技术团队主要从事与人类老龄化疾病相关的药物制剂材料和技术的应用基础研究，研究方向包括抗菌高分子材料与制剂、高端缓控释材料与制剂、易服用口服制剂、功能化DNA纳米材料、高活性小分子药物和材料改性、单分散微纳皮肤制剂、智能医学信息处理与疾病诊疗等。目前，团队共有科研人员40多人，包括研究员3人、副研究员1人、博后和高级助理9人，硕博研究生30余人。\n联系方式\n联系人：药物制剂材料与技术团队 王炜\n电 话：18857416617\n邮 箱：wangwei1@nimte.ac.cn",
-            "education": "| 硕士"
-          },
-          "screening": {
-            "verdict": "需要人工核实",
-            "priority": "普通核实",
-            "reasons": [
-              "专业、年龄、身份及具体经验尚未全部核实，不判定明确符合"
-            ]
-          }
-        }
-      ],
+      "body_positions": [],
       "conditions_status": "parsed_roles",
       "detail": {
-        "run_id": "ba193aed-002d-4a6d-a915-107774f33f99",
-        "status": "ok",
-        "url": "https://job.nimte.ac.cn/system/userInfo/positionInfo?id=2128056180178989057&isDelivery=null",
-        "characters": 912,
-        "checked_at": "2026-12-08T11:53:23+00:00",
-        "rule_version": 2
+        "status": "failed",
+        "error": "Not observed in this batch list window; detail not re-requested",
+        "checked_at": "2026-12-25T13:48:02+00:00"
       }
     },
     {
@@ -403,17 +1161,21 @@
       "listing": {},
       "first_seen": "2026-12-06T02:30:08+00:00",
       "last_seen": "2026-12-08T11:53:15+00:00",
-      "notice_type": "招聘公告",
+      "notice_type": "待核实",
       "screening": {
         "verdict": "需要人工核实",
         "reasons": [
-          "正文未识别到目标技术关键词，不能据此认定岗位不匹配"
+          "本次正文获取失败，旧证据可能过时"
         ],
         "unknown_fields": [
           "employment",
-          "graduate"
-        ],
-        "scope": "公告级初筛；尚未逐岗位核实，不输出明确符合"
+          "location",
+          "education",
+          "major",
+          "experience",
+          "graduate",
+          "deadline"
+        ]
       },
       "requirements_evidence": {
         "employment": [],
@@ -468,32 +1230,12 @@
       },
       "technical_keywords": [],
       "attachments": [],
-      "body_positions": [
-        {
-          "url": "https://job.nimte.ac.cn/system/userInfo/positionInfo?id=2074003028366884865&isDelivery=null",
-          "section": "官方单岗位详情",
-          "fields": {
-            "name": "研究生处综合管理岗位",
-            "requirements": "已投递\n研究生处综合管理岗位 招聘人数：1人\n发布日期：2026-11-30 |截止日期：2026-12-13研究生处\n申请岗位\n基础信息\n| 工作类别\n| 招聘领域\n| 学历\n| 专业\n| 工作地点\n| 管理\n| 管理/支撑\n| 硕士\n| 材料、化学、机械、生物医学工程或教育学、心理学等相关专业背景\n| 宁波市\n教育，培养，思政\n研究方向\n\\\n岗位职责\n1、负责研究生培养管理和日常事务管理工作，处理研究生的突发事件；\n2、负责指导研究生会和组织校园文体学术活动；\n3、负责新媒体宣传工作，微信公众号、抖音账号等宣传阵地的运行和管理；\n4、协助做好研究生心理思政和安全稳定工作；\n5、协助做好部门对内对外沟通接待工作；\n6、完成领导交办的其他工作。\n任职要求\n1、政治素养：政治立场坚定，作风踏实正派，中共党员优先；\n2、教育水平：硕士研究生及以上学历学位，具有材料、化学、机械、生物医学工程或教育学、心理学等相关专业背景的优先考虑；\n3、工作经验：热爱教育事业，有教育管理类岗位工作经验者或学生干部经历者优先；\n4、技能要求：熟练使用各类办公软件，具有较强的沟通表达能力、策划组织能力、文字写作能力；\n5、工作态度：具有良好的服务意识和团队协作精神，抗压能力强，认真细致，责任心强；\n6、其他要求：35周岁以下，身体健康，无各类不良或违法记录。\n部门/团队介绍\n研究生处主要负责组织实施全所学位与研究生教育工作，包括学科建设、招生选拔、人才培养、课程教学、学位申请和授予、导师队伍建设、学工活动、就业校友以及相关制度建设。\n联系方式\n联系人：研究生处 杨老师\n电 话：0574-86665619\n邮 箱：zhaopin@nimte.ac.cn",
-            "education": "| 硕士"
-          },
-          "screening": {
-            "verdict": "需要人工核实",
-            "priority": "普通核实",
-            "reasons": [
-              "专业、年龄、身份及具体经验尚未全部核实，不判定明确符合"
-            ]
-          }
-        }
-      ],
+      "body_positions": [],
       "conditions_status": "parsed_roles",
       "detail": {
-        "run_id": "ba193aed-002d-4a6d-a915-107774f33f99",
-        "status": "ok",
-        "url": "https://job.nimte.ac.cn/system/userInfo/positionInfo?id=2074003028366884865&isDelivery=null",
-        "characters": 724,
-        "checked_at": "2026-12-08T11:53:24+00:00",
-        "rule_version": 2
+        "status": "failed",
+        "error": "Not observed in this batch list window; detail not re-requested",
+        "checked_at": "2026-12-25T13:48:02+00:00"
       }
     },
     {
@@ -510,18 +1252,21 @@
       "listing": {},
       "first_seen": "2026-12-06T02:30:08+00:00",
       "last_seen": "2026-12-08T11:53:15+00:00",
-      "notice_type": "招聘公告",
+      "notice_type": "待核实",
       "screening": {
         "verdict": "需要人工核实",
         "reasons": [
-          "正文出现技术相关词：计算机；需核对具体岗位"
+          "本次正文获取失败，旧证据可能过时"
         ],
         "unknown_fields": [
           "employment",
+          "location",
+          "education",
+          "major",
           "experience",
-          "graduate"
-        ],
-        "scope": "公告级初筛；尚未逐岗位核实，不输出明确符合"
+          "graduate",
+          "deadline"
+        ]
       },
       "requirements_evidence": {
         "employment": [],
@@ -570,32 +1315,12 @@
         "计算机"
       ],
       "attachments": [],
-      "body_positions": [
-        {
-          "url": "https://job.nimte.ac.cn/system/userInfo/positionInfo?id=2125835030350823425&isDelivery=null",
-          "section": "官方单岗位详情",
-          "fields": {
-            "name": "药物制剂材料与技术团队 抗菌高分子材料与制剂等方向高级助理",
-            "requirements": "已投递\n药物制剂材料与技术团队 抗菌高分子材料与制剂等方向高级助理 招聘人数：1人\n发布日期：2026-11-26 |截止日期：2027-11-25药物制剂材料与技术团队\n申请岗位\n基础信息\n| 工作类别\n| 招聘领域\n| 学历\n| 专业\n| 工作地点\n| 科研\n| 生物医学工程\n| 硕士\n| 药剂学、高分子科学、生物医学材料、细胞分子生物学、制剂工程等\n| 慈溪市\n药物制剂材料与技术\n抗菌高分子材料与制剂等方向\n高级助理\n研究方向\n抗菌高分子材料与制剂等方向\n岗位职责\n1.抗菌高分子材料设计与构建：基于阳离子聚合物、抗菌肽模拟物、聚合离子液体等结构平台，利用阴离子/阳离子开环聚合、缩合聚合、可控/活性聚合等方法，设计并合成新型抗菌高分子材料；系统研究其结构–活性关系及作用机制。\n2.抗菌制剂与递送系统开发：构建长效缓控释系统、靶向递送载体、微纳制剂或智能响应型抗菌材料；评估材料的理化性质、药物释放行为及体外抗菌活性。\n3.新靶点与抗菌机制探索：开展膜破坏、胞内干扰、代谢抑制等多靶点作用机制研究；结合多种表征手段（代谢组学、基因组学、流式、显微成像等）解析材料与病原体的相互作用规律。\n任职要求\n1.已取得或即将取得药剂学、高分子科学、酶工程、生物医学材料、细胞分子生物学、制剂工程、计算机、电子信息、自动化等相关专业硕士学位；\n2.具有较强的独立科研能力，具备较强的分析问题和解决问题的能力；具有较好的阅读和写作能力，发表过较高水平的学术论文；具有良好的团队合作精神、较好的口头表达能力、沟通协调能力和浓厚的科研兴趣。\n部门/团队介绍\n中国科学院宁波材料所药物制剂材料与技术团队主要从事与人类老龄化疾病相关的药物制剂材料和技术的应用基础研究，研究方向包括抗菌高分子材料与制剂、高端缓控释材料与制剂、易服用口服制剂、功能化DNA纳米材料、高活性小分子药物和材料改性、单分散微纳皮肤制剂、智能医学信息处理与疾病诊疗等。目前，团队共有科研人员40多人，包括研究员3人、副研究员1人、博后和高级助理9人，硕博研究生30余人。\n联系方式\n联系人：药物制剂材料与技术团队 王炜\n电 话：18857416617\n邮 箱：wangwei1@nimte.ac.cn",
-            "education": "| 硕士"
-          },
-          "screening": {
-            "verdict": "需要人工核实",
-            "priority": "普通核实",
-            "reasons": [
-              "专业、年龄、身份及具体经验尚未全部核实，不判定明确符合"
-            ]
-          }
-        }
-      ],
+      "body_positions": [],
       "conditions_status": "parsed_roles",
       "detail": {
-        "run_id": "ba193aed-002d-4a6d-a915-107774f33f99",
-        "status": "ok",
-        "url": "https://job.nimte.ac.cn/system/userInfo/positionInfo?id=2125835030350823425&isDelivery=null",
-        "characters": 931,
-        "checked_at": "2026-12-08T11:53:25+00:00",
-        "rule_version": 2
+        "status": "failed",
+        "error": "Not observed in this batch list window; detail not re-requested",
+        "checked_at": "2026-12-25T13:48:03+00:00"
       }
     },
     {
@@ -616,14 +1341,17 @@
       "screening": {
         "verdict": "需要人工核实",
         "reasons": [
-          "正文出现技术相关词：计算机、软件工程；需核对具体岗位",
-          "正文提到博士；需核对各岗位学历，不能排除整份公告"
+          "本次正文获取失败，旧证据可能过时"
         ],
         "unknown_fields": [
+          "employment",
           "location",
+          "education",
+          "major",
+          "experience",
+          "graduate",
           "deadline"
-        ],
-        "scope": "公告级初筛；尚未逐岗位核实，不输出明确符合"
+        ]
       },
       "requirements_evidence": {
         "employment": [
@@ -733,12 +1461,9 @@
       "body_positions": [],
       "conditions_status": "body_evidence_only",
       "detail": {
-        "run_id": "ba193aed-002d-4a6d-a915-107774f33f99",
-        "status": "ok",
-        "url": "https://hr.zju.edu.cn/cn/2026/1201/c29598a3232832/page.htm",
-        "characters": 3209,
-        "checked_at": "2026-12-08T11:53:26+00:00",
-        "rule_version": 2
+        "status": "failed",
+        "error": "Not observed in this batch list window; detail not re-requested",
+        "checked_at": "2026-12-25T13:48:03+00:00"
       }
     },
     {
@@ -757,21 +1482,19 @@
       "last_seen": "2026-12-08T11:53:15+00:00",
       "notice_type": "录用公示/考察",
       "screening": {
-        "verdict": "明确不符合",
+        "verdict": "需要人工核实",
         "reasons": [
-          "这是招聘流程通知，不是新的岗位报名公告（依据公告标题）",
-          "正文未识别到目标技术关键词，不能据此认定岗位不匹配",
-          "正文提到博士；需核对各岗位学历，不能排除整份公告"
+          "本次正文获取失败，旧证据可能过时"
         ],
         "unknown_fields": [
           "employment",
           "location",
+          "education",
           "major",
           "experience",
           "graduate",
           "deadline"
-        ],
-        "scope": "公告级初筛；尚未逐岗位核实，不输出明确符合"
+        ]
       },
       "requirements_evidence": {
         "employment": [],
@@ -809,12 +1532,9 @@
       "body_positions": [],
       "conditions_status": "body_evidence_only",
       "detail": {
-        "run_id": "ba193aed-002d-4a6d-a915-107774f33f99",
-        "status": "ok",
-        "url": "https://hr.zju.edu.cn/cn/2026/1130/c29598a3232162/page.htm",
-        "characters": 528,
-        "checked_at": "2026-12-08T11:53:27+00:00",
-        "rule_version": 2
+        "status": "failed",
+        "error": "Not observed in this batch list window; detail not re-requested",
+        "checked_at": "2026-12-25T13:48:04+00:00"
       }
     },
     {
@@ -830,7 +1550,7 @@
       "status": "待核实",
       "listing": {},
       "first_seen": "2026-11-25T12:38:26+00:00",
-      "last_seen": "2026-12-08T11:53:15+00:00",
+      "last_seen": "2026-12-25T13:47:45+00:00",
       "notice_type": "招聘公告",
       "screening": {
         "verdict": "需要人工核实",
@@ -899,11 +1619,11 @@
       "body_positions": [],
       "conditions_status": "body_evidence_only",
       "detail": {
-        "run_id": "ba193aed-002d-4a6d-a915-107774f33f99",
+        "run_id": "62e45ca0-1ba3-4572-b6d7-c3371be13a13",
         "status": "ok",
         "url": "https://rsc.zjgsu.edu.cn/2026/1119/c938a235239/page.htm",
         "characters": 826,
-        "checked_at": "2026-12-08T11:53:28+00:00",
+        "checked_at": "2026-12-25T13:48:06+00:00",
         "rule_version": 2
       }
     },
@@ -920,14 +1640,14 @@
       "status": "待核实",
       "listing": {},
       "first_seen": "2026-11-18T11:50:00+00:00",
-      "last_seen": "2026-12-08T11:53:15+00:00",
+      "last_seen": "2026-12-22T12:11:43+00:00",
       "body_positions": [],
       "attachments": [],
       "notice_type": "校内招聘",
       "detail": {
         "status": "failed",
-        "error": "Redirected outside official article host or to login; authentication not attempted",
-        "checked_at": "2026-12-08T11:53:29+00:00"
+        "error": "Not observed in this batch list window; detail not re-requested",
+        "checked_at": "2026-12-25T13:48:06+00:00"
       },
       "screening": {
         "verdict": "需要人工核实",
@@ -958,14 +1678,14 @@
       "status": "待核实",
       "listing": {},
       "first_seen": "2026-11-18T11:50:00+00:00",
-      "last_seen": "2026-12-08T11:53:15+00:00",
+      "last_seen": "2026-12-22T12:11:43+00:00",
       "body_positions": [],
       "attachments": [],
       "notice_type": "校内招聘",
       "detail": {
         "status": "failed",
-        "error": "Redirected outside official article host or to login; authentication not attempted",
-        "checked_at": "2026-12-08T11:53:31+00:00"
+        "error": "Not observed in this batch list window; detail not re-requested",
+        "checked_at": "2026-12-25T13:48:07+00:00"
       },
       "screening": {
         "verdict": "需要人工核实",
@@ -997,19 +1717,21 @@
       "listing": {},
       "first_seen": "2026-11-18T11:50:00+00:00",
       "last_seen": "2026-12-08T11:53:15+00:00",
-      "notice_type": "招聘公告",
+      "notice_type": "待核实",
       "screening": {
         "verdict": "需要人工核实",
         "reasons": [
-          "正文出现技术相关词：C++；需核对具体岗位",
-          "正文提到博士；需核对各岗位学历，不能排除整份公告"
+          "本次正文获取失败，旧证据可能过时"
         ],
         "unknown_fields": [
           "employment",
+          "location",
+          "education",
+          "major",
           "experience",
-          "graduate"
-        ],
-        "scope": "公告级初筛；尚未逐岗位核实，不输出明确符合"
+          "graduate",
+          "deadline"
+        ]
       },
       "requirements_evidence": {
         "employment": [],
@@ -1066,32 +1788,12 @@
         "C++"
       ],
       "attachments": [],
-      "body_positions": [
-        {
-          "url": "https://job.nimte.ac.cn/system/userInfo/positionInfo?id=2122557481889853442&isDelivery=null",
-          "section": "官方单岗位详情",
-          "fields": {
-            "name": "飞行控制方向博士后",
-            "requirements": "已投递\n飞行控制方向博士后 招聘人数：1人\n发布日期：2026-11-17 |截止日期：2027-10-31航天结构及功能复合材料团队\n申请岗位\n基础信息\n| 工作类别\n| 招聘领域\n| 学历\n| 专业\n| 工作地点\n| 科研\n| 先进制造\n| 博士\n| 航空宇航科学与技术、控制科学与工程、导航制导与控制等相关专业\n| 宁波前湾新区\n飞分布式电推、飞行器动力学建模、飞控算法\n研究方向\n飞行控制方向\n岗位职责\n1、面向多涵道分布式电推进垂直起降飞行器（eVTOL），开展飞行动力学建模、飞行控制系统设计及控制算法研究，重点研究多涵道协同控制与推力分配等关键技术。\n2、负责飞行控制算法开发、仿真分析与试验验证，推动控制算法的工程应用。\n3、参与相关科研项目申报与实施，开展关键技术攻关，发表高水平学术论文、申请发明专利，推动科研成果转化。\n任职要求\n1、具有航空宇航科学与技术、控制科学与工程、导航制导与控制等相关专业博士学位，具有飞行控制或相关领域研究背景。\n2、掌握自动控制理论、飞行动力学及飞行器建模与控制方法，具有多旋翼、涵道风扇、分布式电推进控制研究经验者优先。\n3、熟练使用MATLAB/Simulink、Python、C/C++等开发工具，具备控制算法开发、仿真验证及工程实现能力，熟悉PX4、ArduPilot等飞控平台者优先。\n4、具有较强的科研创新能力、学术论文写作能力及团队协作精神，能够独立承担科研任务。\n部门/团队介绍\n航天结构及功能复合材料团队聚焦空天领域高端装备轻量化、一体化的应用需求，致力于完整技术链的建立与优化，开展轻量化部件的设计、制造、检测、评估等环节的协同创新技术攻关。主要研究方向包括：工业级金属增材制造应用技术研究（创新结构功能一体化设计、高质量SLM/WAAM成型工艺优化、高效率产品性能评估方法等）；基于先进复合材料的多目标协同优化应用技术研究（复杂结构高质量成型工艺优化、极端环境复合材料应用评价技术等）。团队负责人长期从事飞行器结构设计、航天特种材料研制及应用研究。团队先后获得国家重点研发计划、省市重大专项及企业委托项目，发表论文百余篇、授权发明专利50余项，多项技术已应用于高技术装备并获批量订单。团队拥有1500余平方米实验室及50余台套检测设备，学术氛围自由，鼓励人员独立开展科学技术研究。\n联系方式\n联系人：航天结构及功能复合材料团队 林欢\n电 话：18658275630\n邮 箱：linhuan@nimte.ac.cn",
-            "education": "飞行控制方向博士后 招聘人数：1人"
-          },
-          "screening": {
-            "verdict": "明确不符合",
-            "priority": "普通核实",
-            "reasons": [
-              "本行学历要求为博士，与已知硕士学历不符"
-            ]
-          }
-        }
-      ],
+      "body_positions": [],
       "conditions_status": "parsed_roles",
       "detail": {
-        "run_id": "ba193aed-002d-4a6d-a915-107774f33f99",
-        "status": "ok",
-        "url": "https://job.nimte.ac.cn/system/userInfo/positionInfo?id=2122557481889853442&isDelivery=null",
-        "characters": 1043,
-        "checked_at": "2026-12-08T11:53:32+00:00",
-        "rule_version": 2
+        "status": "failed",
+        "error": "Not observed in this batch list window; detail not re-requested",
+        "checked_at": "2026-12-25T13:48:07+00:00"
       }
     },
     {
@@ -1106,7 +1808,7 @@
       "deadline": null,
       "status": "待核实",
       "first_seen": "2026-11-15T04:51:38+00:00",
-      "last_seen": "2026-12-08T11:53:15+00:00",
+      "last_seen": "2026-12-25T13:47:45+00:00",
       "notice_type": "招聘公告",
       "screening": {
         "verdict": "需要人工核实",
@@ -1151,11 +1853,11 @@
       "body_positions": [],
       "conditions_status": "images_require_review",
       "detail": {
-        "run_id": "ba193aed-002d-4a6d-a915-107774f33f99",
+        "run_id": "62e45ca0-1ba3-4572-b6d7-c3371be13a13",
         "status": "ok",
         "url": "https://iam.zju.edu.cn/2026/0723/c93639a3190973/page.htm",
         "characters": 435,
-        "checked_at": "2026-12-08T11:53:33+00:00",
+        "checked_at": "2026-12-25T13:48:08+00:00",
         "rule_version": 2
       },
       "listing": {}
@@ -1172,7 +1874,7 @@
       "deadline": null,
       "status": "待核实",
       "first_seen": "2026-11-15T04:51:38+00:00",
-      "last_seen": "2026-12-08T11:53:15+00:00",
+      "last_seen": "2026-12-25T13:47:45+00:00",
       "notice_type": "招聘公告",
       "screening": {
         "verdict": "需要人工核实",
@@ -1222,11 +1924,11 @@
       "body_positions": [],
       "conditions_status": "body_evidence_only",
       "detail": {
-        "run_id": "ba193aed-002d-4a6d-a915-107774f33f99",
+        "run_id": "62e45ca0-1ba3-4572-b6d7-c3371be13a13",
         "status": "ok",
         "url": "https://iam.zju.edu.cn/2026/0723/c93639a3190972/page.htm",
         "characters": 1406,
-        "checked_at": "2026-12-08T11:53:33+00:00",
+        "checked_at": "2026-12-25T13:48:09+00:00",
         "rule_version": 2
       },
       "listing": {}
@@ -1243,7 +1945,7 @@
       "deadline": null,
       "status": "待核实",
       "first_seen": "2026-11-15T04:51:38+00:00",
-      "last_seen": "2026-12-08T11:53:15+00:00",
+      "last_seen": "2026-12-25T13:47:45+00:00",
       "notice_type": "招聘公告",
       "screening": {
         "verdict": "需要人工核实",
@@ -1288,11 +1990,11 @@
       "body_positions": [],
       "conditions_status": "images_require_review",
       "detail": {
-        "run_id": "ba193aed-002d-4a6d-a915-107774f33f99",
+        "run_id": "62e45ca0-1ba3-4572-b6d7-c3371be13a13",
         "status": "ok",
         "url": "https://iam.zju.edu.cn/2026/0723/c93639a3190971/page.htm",
         "characters": 431,
-        "checked_at": "2026-12-08T11:53:34+00:00",
+        "checked_at": "2026-12-25T13:48:10+00:00",
         "rule_version": 2
       },
       "listing": {}
@@ -1309,7 +2011,7 @@
       "deadline": null,
       "status": "待核实",
       "first_seen": "2026-11-15T04:51:38+00:00",
-      "last_seen": "2026-12-08T11:53:15+00:00",
+      "last_seen": "2026-12-25T13:47:45+00:00",
       "notice_type": "招聘公告",
       "screening": {
         "verdict": "需要人工核实",
@@ -1395,11 +2097,11 @@
       ],
       "conditions_status": "parsed_roles",
       "detail": {
-        "run_id": "ba193aed-002d-4a6d-a915-107774f33f99",
+        "run_id": "62e45ca0-1ba3-4572-b6d7-c3371be13a13",
         "status": "ok",
         "url": "https://hyyzp.xidian.edu.cn/portal/info/d2ae243502b1422496d30a0777e4d015",
         "characters": 500,
-        "checked_at": "2026-12-08T11:53:35+00:00",
+        "checked_at": "2026-12-25T13:48:11+00:00",
         "rule_version": 2
       },
       "listing": {}
@@ -1416,7 +2118,7 @@
       "deadline": null,
       "status": "待核实",
       "first_seen": "2026-11-15T04:51:38+00:00",
-      "last_seen": "2026-12-08T11:53:15+00:00",
+      "last_seen": "2026-12-25T13:47:45+00:00",
       "notice_type": "招聘公告",
       "screening": {
         "verdict": "需要人工核实",
@@ -1502,11 +2204,11 @@
       ],
       "conditions_status": "parsed_roles",
       "detail": {
-        "run_id": "ba193aed-002d-4a6d-a915-107774f33f99",
+        "run_id": "62e45ca0-1ba3-4572-b6d7-c3371be13a13",
         "status": "ok",
         "url": "https://hyyzp.xidian.edu.cn/portal/info/06e91b0fff2041c7876a7be43a229576",
         "characters": 501,
-        "checked_at": "2026-12-08T11:53:36+00:00",
+        "checked_at": "2026-12-25T13:48:12+00:00",
         "rule_version": 2
       },
       "listing": {}
@@ -1523,7 +2225,7 @@
       "deadline": null,
       "status": "待核实",
       "first_seen": "2026-11-15T04:51:38+00:00",
-      "last_seen": "2026-12-08T11:53:15+00:00",
+      "last_seen": "2026-12-25T13:47:45+00:00",
       "notice_type": "招聘公告",
       "screening": {
         "verdict": "需要人工核实",
@@ -1609,11 +2311,11 @@
       ],
       "conditions_status": "parsed_roles",
       "detail": {
-        "run_id": "ba193aed-002d-4a6d-a915-107774f33f99",
+        "run_id": "62e45ca0-1ba3-4572-b6d7-c3371be13a13",
         "status": "ok",
         "url": "https://hyyzp.xidian.edu.cn/portal/info/8892eb6dcd984d028458ec5053d79858",
         "characters": 503,
-        "checked_at": "2026-12-08T11:53:37+00:00",
+        "checked_at": "2026-12-25T13:48:12+00:00",
         "rule_version": 2
       },
       "listing": {}
@@ -1630,7 +2332,7 @@
       "deadline": null,
       "status": "待核实",
       "first_seen": "2026-11-15T04:51:38+00:00",
-      "last_seen": "2026-12-08T11:53:15+00:00",
+      "last_seen": "2026-12-25T13:47:45+00:00",
       "notice_type": "招聘公告",
       "screening": {
         "verdict": "需要人工核实",
@@ -1700,11 +2402,11 @@
       ],
       "conditions_status": "parsed_roles",
       "detail": {
-        "run_id": "ba193aed-002d-4a6d-a915-107774f33f99",
+        "run_id": "62e45ca0-1ba3-4572-b6d7-c3371be13a13",
         "status": "ok",
         "url": "https://hyyzp.xidian.edu.cn/portal/info/d0d3d039114d4ea3a699afa593b90c65",
         "characters": 1040,
-        "checked_at": "2026-12-08T11:53:37+00:00",
+        "checked_at": "2026-12-25T13:48:13+00:00",
         "rule_version": 2
       },
       "listing": {}
@@ -1721,7 +2423,7 @@
       "deadline": null,
       "status": "待核实",
       "first_seen": "2026-11-15T04:51:38+00:00",
-      "last_seen": "2026-12-08T11:53:15+00:00",
+      "last_seen": "2026-12-25T13:47:45+00:00",
       "notice_type": "招聘公告",
       "screening": {
         "verdict": "需要人工核实",
@@ -1799,11 +2501,11 @@
       ],
       "conditions_status": "parsed_roles",
       "detail": {
-        "run_id": "ba193aed-002d-4a6d-a915-107774f33f99",
+        "run_id": "62e45ca0-1ba3-4572-b6d7-c3371be13a13",
         "status": "ok",
         "url": "https://hyyzp.xidian.edu.cn/portal/info/1bfc3fe7b2f44eaabb9a9a43274d61dc",
         "characters": 953,
-        "checked_at": "2026-12-08T11:53:38+00:00",
+        "checked_at": "2026-12-25T13:48:14+00:00",
         "rule_version": 2
       },
       "listing": {}
@@ -1820,7 +2522,7 @@
       "deadline": null,
       "status": "待核实",
       "first_seen": "2026-11-15T04:51:38+00:00",
-      "last_seen": "2026-12-08T11:53:15+00:00",
+      "last_seen": "2026-12-25T13:47:45+00:00",
       "notice_type": "招聘公告",
       "screening": {
         "verdict": "需要人工核实",
@@ -1899,11 +2601,11 @@
       ],
       "conditions_status": "parsed_roles",
       "detail": {
-        "run_id": "ba193aed-002d-4a6d-a915-107774f33f99",
+        "run_id": "62e45ca0-1ba3-4572-b6d7-c3371be13a13",
         "status": "ok",
         "url": "https://hyyzp.xidian.edu.cn/portal/info/795318ebe95c46cb83e224bb3f2d9a4a",
         "characters": 1046,
-        "checked_at": "2026-12-08T11:53:39+00:00",
+        "checked_at": "2026-12-25T13:48:15+00:00",
         "rule_version": 2
       },
       "listing": {}
@@ -1920,7 +2622,7 @@
       "deadline": null,
       "status": "待核实",
       "first_seen": "2026-11-15T04:51:38+00:00",
-      "last_seen": "2026-12-08T11:53:15+00:00",
+      "last_seen": "2026-12-25T13:47:45+00:00",
       "notice_type": "招聘公告",
       "screening": {
         "verdict": "需要人工核实",
@@ -1999,11 +2701,11 @@
       ],
       "conditions_status": "parsed_roles",
       "detail": {
-        "run_id": "ba193aed-002d-4a6d-a915-107774f33f99",
+        "run_id": "62e45ca0-1ba3-4572-b6d7-c3371be13a13",
         "status": "ok",
         "url": "https://hyyzp.xidian.edu.cn/portal/info/946a87859e6241668bf074f8f945f9af",
         "characters": 1106,
-        "checked_at": "2026-12-08T11:53:40+00:00",
+        "checked_at": "2026-12-25T13:48:16+00:00",
         "rule_version": 2
       },
       "listing": {}
@@ -2020,7 +2722,7 @@
       "deadline": null,
       "status": "待核实",
       "first_seen": "2026-11-15T04:51:38+00:00",
-      "last_seen": "2026-12-08T11:53:15+00:00",
+      "last_seen": "2026-12-25T13:47:45+00:00",
       "notice_type": "招聘公告",
       "screening": {
         "verdict": "需要人工核实",
@@ -2095,11 +2797,11 @@
       ],
       "conditions_status": "parsed_roles",
       "detail": {
-        "run_id": "ba193aed-002d-4a6d-a915-107774f33f99",
+        "run_id": "62e45ca0-1ba3-4572-b6d7-c3371be13a13",
         "status": "ok",
         "url": "https://hyyzp.xidian.edu.cn/portal/info/4c4db4cdec3b411d863717ce35ae8907",
         "characters": 1051,
-        "checked_at": "2026-12-08T11:53:40+00:00",
+        "checked_at": "2026-12-25T13:48:16+00:00",
         "rule_version": 2
       },
       "listing": {}
@@ -2116,7 +2818,7 @@
       "deadline": null,
       "status": "待核实",
       "first_seen": "2026-11-15T04:51:38+00:00",
-      "last_seen": "2026-12-08T11:53:15+00:00",
+      "last_seen": "2026-12-25T13:47:45+00:00",
       "notice_type": "招聘公告",
       "screening": {
         "verdict": "需要人工核实",
@@ -2183,11 +2885,11 @@
       ],
       "conditions_status": "parsed_roles",
       "detail": {
-        "run_id": "ba193aed-002d-4a6d-a915-107774f33f99",
+        "run_id": "62e45ca0-1ba3-4572-b6d7-c3371be13a13",
         "status": "ok",
         "url": "https://hyyzp.xidian.edu.cn/portal/info/1f52f9871bf648b5b2a57fbbae57176f",
         "characters": 422,
-        "checked_at": "2026-12-08T11:53:41+00:00",
+        "checked_at": "2026-12-25T13:48:17+00:00",
         "rule_version": 2
       },
       "listing": {}
@@ -2204,7 +2906,7 @@
       "deadline": null,
       "status": "待核实",
       "first_seen": "2026-11-15T04:51:38+00:00",
-      "last_seen": "2026-12-08T11:53:15+00:00",
+      "last_seen": "2026-12-25T13:47:45+00:00",
       "notice_type": "招聘公告",
       "screening": {
         "verdict": "需要人工核实",
@@ -2291,11 +2993,11 @@
       ],
       "conditions_status": "parsed_roles",
       "detail": {
-        "run_id": "ba193aed-002d-4a6d-a915-107774f33f99",
+        "run_id": "62e45ca0-1ba3-4572-b6d7-c3371be13a13",
         "status": "ok",
         "url": "https://hyyzp.xidian.edu.cn/portal/info/63d8e26c92cb4443bfe7d9caca2b09e3",
         "characters": 395,
-        "checked_at": "2026-12-08T11:53:42+00:00",
+        "checked_at": "2026-12-25T13:48:18+00:00",
         "rule_version": 2
       },
       "listing": {}
@@ -2312,7 +3014,7 @@
       "deadline": null,
       "status": "待核实",
       "first_seen": "2026-11-15T04:51:38+00:00",
-      "last_seen": "2026-12-08T11:53:15+00:00",
+      "last_seen": "2026-12-25T13:47:45+00:00",
       "notice_type": "招聘公告",
       "screening": {
         "verdict": "需要人工核实",
@@ -2375,11 +3077,11 @@
       ],
       "conditions_status": "parsed_roles",
       "detail": {
-        "run_id": "ba193aed-002d-4a6d-a915-107774f33f99",
+        "run_id": "62e45ca0-1ba3-4572-b6d7-c3371be13a13",
         "status": "ok",
         "url": "https://hyyzp.xidian.edu.cn/portal/info/258568ac76dc4994b16e4246b4960522",
         "characters": 449,
-        "checked_at": "2026-12-08T11:53:43+00:00",
+        "checked_at": "2026-12-25T13:48:19+00:00",
         "rule_version": 2
       },
       "listing": {}
@@ -2396,7 +3098,7 @@
       "deadline": null,
       "status": "待核实",
       "first_seen": "2026-11-15T04:51:38+00:00",
-      "last_seen": "2026-12-08T11:53:15+00:00",
+      "last_seen": "2026-12-25T13:47:45+00:00",
       "notice_type": "招聘公告",
       "screening": {
         "verdict": "需要人工核实",
@@ -2479,11 +3181,11 @@
       ],
       "conditions_status": "parsed_roles",
       "detail": {
-        "run_id": "ba193aed-002d-4a6d-a915-107774f33f99",
+        "run_id": "62e45ca0-1ba3-4572-b6d7-c3371be13a13",
         "status": "ok",
         "url": "https://hyyzp.xidian.edu.cn/portal/info/e22a1bc2c4444463903468756975d814",
         "characters": 419,
-        "checked_at": "2026-12-08T11:53:43+00:00",
+        "checked_at": "2026-12-25T13:48:20+00:00",
         "rule_version": 2
       },
       "listing": {}
@@ -2500,7 +3202,7 @@
       "deadline": null,
       "status": "待核实",
       "first_seen": "2026-11-15T04:51:38+00:00",
-      "last_seen": "2026-12-08T11:53:15+00:00",
+      "last_seen": "2026-12-25T13:47:45+00:00",
       "notice_type": "招聘公告",
       "screening": {
         "verdict": "需要人工核实",
@@ -2575,11 +3277,11 @@
       ],
       "conditions_status": "parsed_roles",
       "detail": {
-        "run_id": "ba193aed-002d-4a6d-a915-107774f33f99",
+        "run_id": "62e45ca0-1ba3-4572-b6d7-c3371be13a13",
         "status": "ok",
         "url": "https://hyyzp.xidian.edu.cn/portal/info/c9549a0bae9d4681b9b056e69a769a2b",
         "characters": 434,
-        "checked_at": "2026-12-08T11:53:44+00:00",
+        "checked_at": "2026-12-25T13:48:20+00:00",
         "rule_version": 2
       },
       "listing": {}
@@ -2596,7 +3298,7 @@
       "deadline": null,
       "status": "待核实",
       "first_seen": "2026-11-15T04:51:38+00:00",
-      "last_seen": "2026-12-08T11:53:15+00:00",
+      "last_seen": "2026-12-25T13:47:45+00:00",
       "notice_type": "招聘公告",
       "screening": {
         "verdict": "需要人工核实",
@@ -2679,11 +3381,11 @@
       ],
       "conditions_status": "parsed_roles",
       "detail": {
-        "run_id": "ba193aed-002d-4a6d-a915-107774f33f99",
+        "run_id": "62e45ca0-1ba3-4572-b6d7-c3371be13a13",
         "status": "ok",
         "url": "https://hyyzp.xidian.edu.cn/portal/info/5f74d138cf4f456e9ab0f314e3022de4",
         "characters": 385,
-        "checked_at": "2026-12-08T11:53:45+00:00",
+        "checked_at": "2026-12-25T13:48:21+00:00",
         "rule_version": 2
       },
       "listing": {}
@@ -2700,7 +3402,7 @@
       "deadline": null,
       "status": "待核实",
       "first_seen": "2026-11-15T04:51:38+00:00",
-      "last_seen": "2026-12-08T11:53:15+00:00",
+      "last_seen": "2026-12-25T13:47:45+00:00",
       "notice_type": "招聘公告",
       "screening": {
         "verdict": "需要人工核实",
@@ -2818,11 +3520,11 @@
       ],
       "conditions_status": "parsed_roles",
       "detail": {
-        "run_id": "ba193aed-002d-4a6d-a915-107774f33f99",
+        "run_id": "62e45ca0-1ba3-4572-b6d7-c3371be13a13",
         "status": "ok",
         "url": "https://hyyzp.xidian.edu.cn/portal/info/bf7098c056ad4a47a73f154c7501402a",
         "characters": 414,
-        "checked_at": "2026-12-08T11:53:46+00:00",
+        "checked_at": "2026-12-25T13:48:22+00:00",
         "rule_version": 2
       },
       "listing": {}
@@ -2839,7 +3541,7 @@
       "deadline": null,
       "status": "待核实",
       "first_seen": "2026-11-15T04:51:38+00:00",
-      "last_seen": "2026-12-08T11:53:15+00:00",
+      "last_seen": "2026-12-25T13:47:45+00:00",
       "notice_type": "招聘公告",
       "screening": {
         "verdict": "需要人工核实",
@@ -2938,11 +3640,11 @@
       ],
       "conditions_status": "parsed_roles",
       "detail": {
-        "run_id": "ba193aed-002d-4a6d-a915-107774f33f99",
+        "run_id": "62e45ca0-1ba3-4572-b6d7-c3371be13a13",
         "status": "ok",
         "url": "https://hyyzp.xidian.edu.cn/portal/info/515b2859cf2b46b392399b228283949b",
         "characters": 526,
-        "checked_at": "2026-12-08T11:53:46+00:00",
+        "checked_at": "2026-12-25T13:48:23+00:00",
         "rule_version": 2
       },
       "listing": {}
@@ -2959,7 +3661,7 @@
       "deadline": null,
       "status": "待核实",
       "first_seen": "2026-11-15T04:51:38+00:00",
-      "last_seen": "2026-12-08T11:53:15+00:00",
+      "last_seen": "2026-12-25T13:47:45+00:00",
       "notice_type": "招聘公告",
       "screening": {
         "verdict": "需要人工核实",
@@ -3042,11 +3744,11 @@
       ],
       "conditions_status": "parsed_roles",
       "detail": {
-        "run_id": "ba193aed-002d-4a6d-a915-107774f33f99",
+        "run_id": "62e45ca0-1ba3-4572-b6d7-c3371be13a13",
         "status": "ok",
         "url": "https://hyyzp.xidian.edu.cn/portal/info/7dd837ddb1bf42dcb259b593ff627cb1",
         "characters": 492,
-        "checked_at": "2026-12-08T11:53:47+00:00",
+        "checked_at": "2026-12-25T13:48:24+00:00",
         "rule_version": 2
       },
       "listing": {}
@@ -3063,7 +3765,7 @@
       "deadline": null,
       "status": "待核实",
       "first_seen": "2026-11-15T04:51:38+00:00",
-      "last_seen": "2026-12-08T11:53:15+00:00",
+      "last_seen": "2026-12-25T13:47:45+00:00",
       "notice_type": "招聘公告",
       "screening": {
         "verdict": "需要人工核实",
@@ -3157,11 +3859,11 @@
       ],
       "conditions_status": "parsed_roles",
       "detail": {
-        "run_id": "ba193aed-002d-4a6d-a915-107774f33f99",
+        "run_id": "62e45ca0-1ba3-4572-b6d7-c3371be13a13",
         "status": "ok",
         "url": "https://hyyzp.xidian.edu.cn/portal/info/243ce0a982ec464aa107fcdc61344375",
         "characters": 469,
-        "checked_at": "2026-12-08T11:53:48+00:00",
+        "checked_at": "2026-12-25T13:48:24+00:00",
         "rule_version": 2
       },
       "listing": {}
@@ -3178,7 +3880,7 @@
       "deadline": null,
       "status": "待核实",
       "first_seen": "2026-11-15T04:51:38+00:00",
-      "last_seen": "2026-12-08T11:53:15+00:00",
+      "last_seen": "2026-12-25T13:47:45+00:00",
       "notice_type": "招聘公告",
       "screening": {
         "verdict": "需要人工核实",
@@ -3284,11 +3986,11 @@
       ],
       "conditions_status": "parsed_roles",
       "detail": {
-        "run_id": "ba193aed-002d-4a6d-a915-107774f33f99",
+        "run_id": "62e45ca0-1ba3-4572-b6d7-c3371be13a13",
         "status": "ok",
         "url": "https://hyyzp.xidian.edu.cn/portal/info/01391d9159704b1d99929123ad44c17d",
         "characters": 558,
-        "checked_at": "2026-12-08T11:53:49+00:00",
+        "checked_at": "2026-12-25T13:48:25+00:00",
         "rule_version": 2
       },
       "listing": {}
@@ -3305,7 +4007,7 @@
       "deadline": null,
       "status": "待核实",
       "first_seen": "2026-11-15T04:51:38+00:00",
-      "last_seen": "2026-12-08T11:53:15+00:00",
+      "last_seen": "2026-12-25T13:47:45+00:00",
       "notice_type": "招聘公告",
       "screening": {
         "verdict": "需要人工核实",
@@ -3411,11 +4113,11 @@
       ],
       "conditions_status": "parsed_roles",
       "detail": {
-        "run_id": "ba193aed-002d-4a6d-a915-107774f33f99",
+        "run_id": "62e45ca0-1ba3-4572-b6d7-c3371be13a13",
         "status": "ok",
         "url": "https://hyyzp.xidian.edu.cn/portal/info/8c6e339d887d4f09be6209057217fccb",
         "characters": 521,
-        "checked_at": "2026-12-08T11:53:49+00:00",
+        "checked_at": "2026-12-25T13:48:26+00:00",
         "rule_version": 2
       },
       "listing": {}
@@ -3433,19 +4135,21 @@
       "status": "待核实",
       "first_seen": "2026-11-15T04:51:38+00:00",
       "last_seen": "2026-12-08T11:53:15+00:00",
-      "notice_type": "招聘公告",
+      "notice_type": "待核实",
       "screening": {
         "verdict": "需要人工核实",
         "reasons": [
-          "正文未识别到目标技术关键词，不能据此认定岗位不匹配",
-          "正文提到博士；需核对各岗位学历，不能排除整份公告"
+          "本次正文获取失败，旧证据可能过时"
         ],
         "unknown_fields": [
           "employment",
+          "location",
+          "education",
+          "major",
           "experience",
-          "graduate"
-        ],
-        "scope": "公告级初筛；尚未逐岗位核实，不输出明确符合"
+          "graduate",
+          "deadline"
+        ]
       },
       "requirements_evidence": {
         "employment": [],
@@ -3495,32 +4199,12 @@
       },
       "technical_keywords": [],
       "attachments": [],
-      "body_positions": [
-        {
-          "url": "https://job.nimte.ac.cn/system/userInfo/positionInfo?id=2120699263605596161&isDelivery=null",
-          "section": "官方单岗位详情",
-          "fields": {
-            "name": "碳/氮化物陶瓷及复合材料+博士后",
-            "requirements": "已投递\n碳/氮化物陶瓷及复合材料+博士后 招聘人数：2人\n发布日期：2026-11-12 |截止日期：2027-11-12碳/氮化物基复合材料团队\n申请岗位\n基础信息\n| 工作类别\n| 招聘领域\n| 学历\n| 专业\n| 工作地点\n| 科研\n| 材料技术\n| 博士\n| 材料物理与化学，材料与化工，陶瓷材料，复合材料\n| 宁波前湾新区\n博士后，陶瓷，复合材料，碳化物，氮化物，能源\n研究方向\n碳化物、氮化物陶瓷及其复合材料的设计、制备与功能化开发\n岗位职责\n1. 开展碳化物、氮化物陶瓷及其复合材料的设计与制备研究；\n2. 申报与执行科研项目，撰写论文与专利；\n3. 协助团队负责人培养指导研究生；\n4. 完成领导交办的各项任务。\n任职要求\n1. 在材料物理与化学、陶瓷材料、复合材料等相关专业领域已取得或即将取得博士学位，年龄一般在35周岁以下；\n2. 具备自驱力与探索精神，具有较强的发现问题、解决问题能力，执行力强；\n3. 能够独立开展科研工作，踏实肯干，有责任心，具备团队协作精神及良好的中英文写作与沟通能力；\n4. 以第一作者身份发表 SCI 论文不少于 2 篇。\n部门/团队介绍\n碳/氮化物基复合材料团队隶属于中国科学院宁波材料所先进核能材料实验室，依托浙江省数据驱动高安全能源材料及应用重点实验室平台。团队面向国家能源安全战略需求，聚焦碳化物、氮化物陶瓷及其复合材料的设计、制备与功能化开发，重点解决苛刻工况下结构材料及其功能化的关键难题；同时，积极拓展材料在半导体与新能源等领域的应用。\n团队秉持“料要成材、材要成器、器要好用”的发展理念，承担国家级、中国科学院、省市级重点项目及企业横向课题等多项重要科研任务。围绕材料组分与微观结构设计、性能调控等基础科学问题开展系统研究，同步推进材料成型、致密化、构件研制、服役可靠性优化等工程技术攻关，持续积累科研成果与核心技术储备，着力推动科研成果落地转化与工程化应用。\n联系方式\n联系人：碳/氮化物基复合材料团队 李寅生\n电 话：0574-87617622\n邮 箱：liyinsheng@nimte.ac.cn",
-            "education": "碳/氮化物陶瓷及复合材料+博士后 招聘人数：2人"
-          },
-          "screening": {
-            "verdict": "明确不符合",
-            "priority": "普通核实",
-            "reasons": [
-              "本行学历要求为博士，与已知硕士学历不符"
-            ]
-          }
-        }
-      ],
+      "body_positions": [],
       "conditions_status": "parsed_roles",
       "detail": {
-        "run_id": "ba193aed-002d-4a6d-a915-107774f33f99",
-        "status": "ok",
-        "url": "https://job.nimte.ac.cn/system/userInfo/positionInfo?id=2120699263605596161&isDelivery=null",
-        "characters": 884,
-        "checked_at": "2026-12-08T11:53:50+00:00",
-        "rule_version": 2
+        "status": "failed",
+        "error": "Not observed in this batch list window; detail not re-requested",
+        "checked_at": "2026-12-25T13:48:26+00:00"
       },
       "listing": {}
     },
@@ -3593,7 +4277,7 @@
       "detail": {
         "status": "failed",
         "error": "Not observed in this batch list window; detail not re-requested",
-        "checked_at": "2026-12-08T11:53:51+00:00"
+        "checked_at": "2026-12-25T13:48:27+00:00"
       },
       "listing": {}
     },
@@ -3690,7 +4374,7 @@
       "detail": {
         "status": "failed",
         "error": "Not observed in this batch list window; detail not re-requested",
-        "checked_at": "2026-12-08T11:53:51+00:00"
+        "checked_at": "2026-12-25T13:48:27+00:00"
       },
       "listing": {}
     },
@@ -3707,19 +4391,21 @@
       "status": "待核实",
       "first_seen": "2026-11-15T04:51:38+00:00",
       "last_seen": "2026-12-08T11:53:15+00:00",
-      "notice_type": "招聘公告",
+      "notice_type": "待核实",
       "screening": {
         "verdict": "需要人工核实",
         "reasons": [
-          "正文未识别到目标技术关键词，不能据此认定岗位不匹配",
-          "正文提到博士；需核对各岗位学历，不能排除整份公告"
+          "本次正文获取失败，旧证据可能过时"
         ],
         "unknown_fields": [
           "employment",
+          "location",
+          "education",
+          "major",
           "experience",
-          "graduate"
-        ],
-        "scope": "公告级初筛；尚未逐岗位核实，不输出明确符合"
+          "graduate",
+          "deadline"
+        ]
       },
       "requirements_evidence": {
         "employment": [],
@@ -3765,32 +4451,12 @@
       },
       "technical_keywords": [],
       "attachments": [],
-      "body_positions": [
-        {
-          "url": "https://job.nimte.ac.cn/system/userInfo/positionInfo?id=2118615012382912514&isDelivery=null",
-          "section": "官方单岗位详情",
-          "fields": {
-            "name": "飞行器气动与CFD仿真方向博士后",
-            "requirements": "已投递\n飞行器气动与CFD仿真方向博士后 招聘人数：2人\n发布日期：2026-11-06 |截止日期：2027-10-31航天结构及功能复合材料团队\n申请岗位\n基础信息\n| 工作类别\n| 招聘领域\n| 学历\n| 专业\n| 工作地点\n| 科研\n| 先进制造\n| 博士\n| 流体力学、空气动力学、飞行器设计、航空宇航科学与技术等\n| 宁波前湾新区\n飞行器设计、仿真设计、轻量化\n研究方向\n飞行器设计\n岗位职责\n1、运用流体力学、空气动力学理论，开展旋翼/固定翼飞行器气动外形设计与布局优化，分析构型与性能关联；\n2、基于CFD工具完成内外流场数值模拟，包括网格划分、仿真计算与后处理，解析流动机理、评估气动特性；\n3、独立或协助完成力-热-声-振-电磁多物理场耦合仿真，支撑空天装备轻量化结构-功能一体化迭代；\n4、参与气动试验设计、大纲编写及风洞/飞行试验实施，撰写试验报告；\n5、开展创新性科研，产出高水平论文与发明专利；\n6、参与国家、地方科研项目申报、方案编写与实施；\n7、协助指导研究生，完成团队交办的其他科研任务。\n任职要求\n1、已取得或即将取得流体力学、空气动力学、飞行器设计、航空宇航科学与技术等相关专业博士学位；\n2、具备飞行器气动设计、CFD 数值仿真相关研究经历，熟练使用主流 CFD 仿真软件和CAD设计软件，具有飞行力学建模与操稳特性相关研究经验者优先；\n3、以第一作者在国内外主流期刊发表高水平论文 2 篇以上，具备独立撰写 SCI 学术论文及科研项目申报书的能力；\n4、具备良好的团队协作和沟通表达能力，具有浓厚的科研兴趣和扎实的专业基础，能够承担部分研究生指导工作。\n部门/团队介绍\n航天结构及功能复合材料团队聚焦空天领域高端装备轻量化、一体化的应用需求，致力于完整技术链的建立与优化，开展轻量化部件的设计、制造、检测、评估等环节的协同创新技术攻关。主要研究方向包括：工业级金属增材制造应用技术研究（创新结构功能一体化设计、高质量SLM/WAAM成型工艺优化、高效率产品性能评估方法等）；基于先进复合材料的多目标协同优化应用技术研究（复杂结构高质量成型工艺优化、极端环境复合材料应用评价技术等）。团队负责人长期从事飞行器结构设计、航天特种材料研制及应用研究。团队先后获得国家重点研发计划、省市重大专项及企业委托项目，发表论文百余篇、授权发明专利50余项，多项技术已应用于高技术装备并获批量订单。团队拥有1500余平方米实验室及50余台套检测设备，学术氛围自由，鼓励人员独立开展科学技术研究。\n联系方式\n联系人：航天结构及功能复合材料团队 林欢\n电 话：18658275630\n邮 箱：linhuan@nimte.ac.cn",
-            "education": "飞行器气动与CFD仿真方向博士后 招聘人数：2人"
-          },
-          "screening": {
-            "verdict": "明确不符合",
-            "priority": "普通核实",
-            "reasons": [
-              "本行学历要求为博士，与已知硕士学历不符"
-            ]
-          }
-        }
-      ],
+      "body_positions": [],
       "conditions_status": "parsed_roles",
       "detail": {
-        "run_id": "ba193aed-002d-4a6d-a915-107774f33f99",
-        "status": "ok",
-        "url": "https://job.nimte.ac.cn/system/userInfo/positionInfo?id=2118615012382912514&isDelivery=null",
-        "characters": 1125,
-        "checked_at": "2026-12-08T11:53:52+00:00",
-        "rule_version": 2
+        "status": "failed",
+        "error": "Not observed in this batch list window; detail not re-requested",
+        "checked_at": "2026-12-25T13:48:28+00:00"
       },
       "listing": {}
     },
@@ -3867,7 +4533,7 @@
       "detail": {
         "status": "failed",
         "error": "Not observed in this batch list window; detail not re-requested",
-        "checked_at": "2026-12-08T11:53:53+00:00"
+        "checked_at": "2026-12-25T13:48:28+00:00"
       },
       "listing": {}
     },
@@ -3883,7 +4549,7 @@
       "deadline": "2027-02-28",
       "status": "待核实",
       "first_seen": "2026-11-15T04:51:38+00:00",
-      "last_seen": "2026-12-08T11:53:15+00:00",
+      "last_seen": "2026-12-25T13:47:45+00:00",
       "notice_type": "招聘公告",
       "screening": {
         "verdict": "需要人工核实",
@@ -3958,11 +4624,11 @@
       ],
       "conditions_status": "parsed_roles",
       "detail": {
-        "run_id": "ba193aed-002d-4a6d-a915-107774f33f99",
+        "run_id": "62e45ca0-1ba3-4572-b6d7-c3371be13a13",
         "status": "ok",
         "url": "https://job.nimte.ac.cn/system/userInfo/positionInfo?id=2089622582015098881&isDelivery=null",
         "characters": 879,
-        "checked_at": "2026-12-08T11:53:54+00:00",
+        "checked_at": "2026-12-25T13:48:29+00:00",
         "rule_version": 2
       },
       "listing": {}
@@ -3979,7 +4645,7 @@
       "deadline": "2026-12-31",
       "status": "待核实",
       "first_seen": "2026-11-15T04:51:38+00:00",
-      "last_seen": "2026-12-08T11:53:15+00:00",
+      "last_seen": "2026-12-25T13:47:45+00:00",
       "notice_type": "招聘公告",
       "screening": {
         "verdict": "需要人工核实",
@@ -4058,11 +4724,11 @@
       ],
       "conditions_status": "parsed_roles",
       "detail": {
-        "run_id": "ba193aed-002d-4a6d-a915-107774f33f99",
+        "run_id": "62e45ca0-1ba3-4572-b6d7-c3371be13a13",
         "status": "ok",
         "url": "https://job.nimte.ac.cn/system/userInfo/positionInfo?id=2062096688824500226&isDelivery=null",
         "characters": 841,
-        "checked_at": "2026-12-08T11:53:54+00:00",
+        "checked_at": "2026-12-25T13:48:30+00:00",
         "rule_version": 2
       },
       "listing": {}
@@ -4079,7 +4745,7 @@
       "deadline": "2027-05-25",
       "status": "待核实",
       "first_seen": "2026-11-15T04:51:38+00:00",
-      "last_seen": "2026-12-08T11:53:15+00:00",
+      "last_seen": "2026-12-25T13:47:45+00:00",
       "notice_type": "招聘公告",
       "screening": {
         "verdict": "需要人工核实",
@@ -4162,11 +4828,11 @@
       ],
       "conditions_status": "parsed_roles",
       "detail": {
-        "run_id": "ba193aed-002d-4a6d-a915-107774f33f99",
+        "run_id": "62e45ca0-1ba3-4572-b6d7-c3371be13a13",
         "status": "ok",
         "url": "https://job.nimte.ac.cn/system/userInfo/positionInfo?id=2059526346696359938&isDelivery=null",
         "characters": 690,
-        "checked_at": "2026-12-08T11:53:55+00:00",
+        "checked_at": "2026-12-25T13:48:31+00:00",
         "rule_version": 2
       },
       "listing": {}
@@ -4183,7 +4849,7 @@
       "deadline": "2027-05-25",
       "status": "待核实",
       "first_seen": "2026-11-15T04:51:38+00:00",
-      "last_seen": "2026-12-08T11:53:15+00:00",
+      "last_seen": "2026-12-25T13:47:45+00:00",
       "notice_type": "招聘公告",
       "screening": {
         "verdict": "需要人工核实",
@@ -4270,11 +4936,11 @@
       ],
       "conditions_status": "parsed_roles",
       "detail": {
-        "run_id": "ba193aed-002d-4a6d-a915-107774f33f99",
+        "run_id": "62e45ca0-1ba3-4572-b6d7-c3371be13a13",
         "status": "ok",
         "url": "https://job.nimte.ac.cn/system/userInfo/positionInfo?id=2059532903093960706&isDelivery=null",
         "characters": 684,
-        "checked_at": "2026-12-08T11:53:56+00:00",
+        "checked_at": "2026-12-25T13:48:32+00:00",
         "rule_version": 2
       },
       "listing": {}
@@ -4291,7 +4957,7 @@
       "deadline": "2027-04-05",
       "status": "待核实",
       "first_seen": "2026-11-15T04:51:38+00:00",
-      "last_seen": "2026-12-08T11:53:15+00:00",
+      "last_seen": "2026-12-25T13:47:45+00:00",
       "notice_type": "招聘公告",
       "screening": {
         "verdict": "需要人工核实",
@@ -4374,11 +5040,11 @@
       ],
       "conditions_status": "parsed_roles",
       "detail": {
-        "run_id": "ba193aed-002d-4a6d-a915-107774f33f99",
+        "run_id": "62e45ca0-1ba3-4572-b6d7-c3371be13a13",
         "status": "ok",
         "url": "https://job.nimte.ac.cn/system/userInfo/positionInfo?id=2041683748678131714&isDelivery=null",
         "characters": 918,
-        "checked_at": "2026-12-08T11:53:57+00:00",
+        "checked_at": "2026-12-25T13:48:33+00:00",
         "rule_version": 2
       },
       "listing": {}
@@ -4456,7 +5122,7 @@
       "detail": {
         "status": "failed",
         "error": "Not observed in this batch list window; detail not re-requested",
-        "checked_at": "2026-12-08T11:53:58+00:00"
+        "checked_at": "2026-12-25T13:48:33+00:00"
       },
       "listing": {}
     },
@@ -4542,7 +5208,7 @@
       "detail": {
         "status": "failed",
         "error": "Not observed in this batch list window; detail not re-requested",
-        "checked_at": "2026-12-08T11:53:58+00:00"
+        "checked_at": "2026-12-25T13:48:34+00:00"
       },
       "listing": {}
     },
@@ -4620,7 +5286,7 @@
       "detail": {
         "status": "failed",
         "error": "Source list failed this batch; detail not re-requested, previous evidence is stale",
-        "checked_at": "2026-12-08T11:53:59+00:00"
+        "checked_at": "2026-12-25T13:48:34+00:00"
       }
     },
     {
@@ -4694,7 +5360,7 @@
       "detail": {
         "status": "failed",
         "error": "Source list failed this batch; detail not re-requested, previous evidence is stale",
-        "checked_at": "2026-12-08T11:53:59+00:00"
+        "checked_at": "2026-12-25T13:48:35+00:00"
       }
     },
     {
@@ -4772,7 +5438,7 @@
       "detail": {
         "status": "failed",
         "error": "Source list failed this batch; detail not re-requested, previous evidence is stale",
-        "checked_at": "2026-12-08T11:54:00+00:00"
+        "checked_at": "2026-12-25T13:48:35+00:00"
       }
     },
     {
@@ -4859,7 +5525,7 @@
       "detail": {
         "status": "failed",
         "error": "Source list failed this batch; detail not re-requested, previous evidence is stale",
-        "checked_at": "2026-12-08T11:54:00+00:00"
+        "checked_at": "2026-12-25T13:48:36+00:00"
       }
     },
     {
@@ -5018,7 +5684,7 @@
       "detail": {
         "status": "failed",
         "error": "Source list failed this batch; detail not re-requested, previous evidence is stale",
-        "checked_at": "2026-12-08T11:54:01+00:00"
+        "checked_at": "2026-12-25T13:48:36+00:00"
       }
     },
     {
@@ -5108,7 +5774,7 @@
       "detail": {
         "status": "failed",
         "error": "Source list failed this batch; detail not re-requested, previous evidence is stale",
-        "checked_at": "2026-12-08T11:54:01+00:00"
+        "checked_at": "2026-12-25T13:48:37+00:00"
       }
     },
     {
@@ -5235,7 +5901,7 @@
       "detail": {
         "status": "failed",
         "error": "Source list failed this batch; detail not re-requested, previous evidence is stale",
-        "checked_at": "2026-12-08T11:54:02+00:00"
+        "checked_at": "2026-12-25T13:48:37+00:00"
       }
     },
     {
@@ -5341,7 +6007,7 @@
       "detail": {
         "status": "failed",
         "error": "Source list failed this batch; detail not re-requested, previous evidence is stale",
-        "checked_at": "2026-12-08T11:54:02+00:00"
+        "checked_at": "2026-12-25T13:48:38+00:00"
       }
     },
     {
@@ -5493,7 +6159,7 @@
       "detail": {
         "status": "failed",
         "error": "Source list failed this batch; detail not re-requested, previous evidence is stale",
-        "checked_at": "2026-12-08T11:54:03+00:00"
+        "checked_at": "2026-12-25T13:48:38+00:00"
       }
     },
     {
@@ -5571,7 +6237,7 @@
       "detail": {
         "status": "failed",
         "error": "Source list failed this batch; detail not re-requested, previous evidence is stale",
-        "checked_at": "2026-12-08T11:54:03+00:00"
+        "checked_at": "2026-12-25T13:48:39+00:00"
       }
     },
     {
@@ -5673,7 +6339,7 @@
       "detail": {
         "status": "failed",
         "error": "Source list failed this batch; detail not re-requested, previous evidence is stale",
-        "checked_at": "2026-12-08T11:54:04+00:00"
+        "checked_at": "2026-12-25T13:48:39+00:00"
       }
     },
     {
@@ -5813,7 +6479,7 @@
       "detail": {
         "status": "failed",
         "error": "Source list failed this batch; detail not re-requested, previous evidence is stale",
-        "checked_at": "2026-12-08T11:54:04+00:00"
+        "checked_at": "2026-12-25T13:48:40+00:00"
       }
     },
     {
@@ -5908,7 +6574,7 @@
       "detail": {
         "status": "failed",
         "error": "Source list failed this batch; detail not re-requested, previous evidence is stale",
-        "checked_at": "2026-12-08T11:54:05+00:00"
+        "checked_at": "2026-12-25T13:48:40+00:00"
       }
     },
     {
@@ -5991,7 +6657,7 @@
       "detail": {
         "status": "failed",
         "error": "Source list failed this batch; detail not re-requested, previous evidence is stale",
-        "checked_at": "2026-12-08T11:54:05+00:00"
+        "checked_at": "2026-12-25T13:48:41+00:00"
       }
     },
     {
@@ -6006,7 +6672,7 @@
       "deadline": null,
       "status": "待核实",
       "first_seen": "2026-11-15T04:15:30+00:00",
-      "last_seen": "2026-12-08T11:53:15+00:00",
+      "last_seen": "2026-12-25T13:47:45+00:00",
       "notice_type": "招聘公告",
       "screening": {
         "verdict": "需要人工核实",
@@ -6221,11 +6887,11 @@
         }
       ],
       "detail": {
-        "run_id": "ba193aed-002d-4a6d-a915-107774f33f99",
+        "run_id": "62e45ca0-1ba3-4572-b6d7-c3371be13a13",
         "status": "ok",
         "url": "https://laser.nimte.ac.cn/view-32693.html",
         "characters": 2301,
-        "checked_at": "2026-12-08T11:54:06+00:00",
+        "checked_at": "2026-12-25T13:48:42+00:00",
         "rule_version": 2
       },
       "conditions_status": "parsed_roles",
@@ -6243,22 +6909,20 @@
       "deadline": null,
       "status": "待核实",
       "first_seen": "2026-11-15T04:15:30+00:00",
-      "last_seen": "2026-12-06T02:30:08+00:00",
+      "last_seen": "2026-12-25T13:47:45+00:00",
       "notice_type": "招聘公告",
       "screening": {
         "verdict": "需要人工核实",
         "reasons": [
-          "本次正文获取失败，旧证据可能过时"
+          "正文出现技术相关词：C++、QT；需核对具体岗位"
         ],
         "unknown_fields": [
           "employment",
-          "location",
-          "education",
           "major",
-          "experience",
           "graduate",
           "deadline"
-        ]
+        ],
+        "scope": "公告级初筛；尚未逐岗位核实，不输出明确符合"
       },
       "requirements_evidence": {
         "employment": [],
@@ -6311,11 +6975,31 @@
         "QT"
       ],
       "attachments": [],
-      "body_positions": [],
+      "body_positions": [
+        {
+          "url": "https://talent.hikvision.com/home/socity/position?postId=A27B035746C0AC6A44CA5D5937F03864",
+          "section": "官方职位详情",
+          "fields": {
+            "name": "海康睿影-C++开发工程师-杭州-社会招聘-海康威视招聘",
+            "requirements": "海康睿影-C++开发工程师-杭州\n职位类别\n研发\n工作地点\n浙江省杭州市\n招聘人数\n1\n工作年限\n及以上\n最低学历\n及以上\n发布时间\n2026-08-03\n职位描述\n1、根据业务需求，负责相关服务组件、客户端的实现与维护；\n2、参与项目需求文档、总体设计、概要设计等相关文档的编写与评审，建立完整的项目档案；\n3、协助完成项目测试、系统上线工作，对项目实施提供支持；\n4、参与方案讨论和技术调研等工作。\n5、对客户进行技术支持，及时有效解决客户问题，为客户的具体应用提供相应的建议；\n职位要求\n职位要求\n1、本科及以上学历，三年以上C++开发经验；\n2、熟练掌握QT开发框架，熟悉TCP/IP协议和网络编程，具有良好的编码习惯；\n3、精通多线程、多进程、网络编程；\n4、熟悉HTTP/HTTPS等网络协议，熟悉WebService、Restful等RPC接口设计；\n5、有良好的编程风格，对C/C++程序常见陷阱有足够的洞察力；\n6、有较强的责任心和抗压能力，遇到难题能够持续保持积极、乐观的态度，并最终解决问题。\n7、具有大数据处理、架构方面的优先考虑；\n8、负责按照公司的环境/职业健康安全相关程序流程开展研发工作。\n申请岗位\n收藏岗位\n扫一扫\n微信扫一扫分享岗位"
+          },
+          "screening": {
+            "verdict": "需要人工核实",
+            "priority": "优先核实",
+            "reasons": [
+              "本岗位行出现目标技术栈，需核实具体职责与资格",
+              "专业、年龄、身份及具体经验尚未全部核实，不判定明确符合"
+            ]
+          }
+        }
+      ],
       "detail": {
-        "status": "failed",
-        "error": "Source list failed this batch; detail not re-requested, previous evidence is stale",
-        "checked_at": "2026-12-08T11:54:06+00:00"
+        "run_id": "62e45ca0-1ba3-4572-b6d7-c3371be13a13",
+        "status": "ok",
+        "url": "https://talent.hikvision.com/home/socity/position?postId=A27B035746C0AC6A44CA5D5937F03864",
+        "characters": 534,
+        "checked_at": "2026-12-25T13:48:43+00:00",
+        "rule_version": 2
       },
       "conditions_status": "parsed_roles",
       "listing": {}
@@ -6381,7 +7065,7 @@
       "detail": {
         "status": "failed",
         "error": "Not observed in this batch list window; detail not re-requested",
-        "checked_at": "2026-12-08T11:54:07+00:00"
+        "checked_at": "2026-12-25T13:48:43+00:00"
       },
       "body_positions": [],
       "conditions_status": "body_evidence_only",
@@ -6452,7 +7136,7 @@
       "detail": {
         "status": "failed",
         "error": "Not observed in this batch list window; detail not re-requested",
-        "checked_at": "2026-12-08T11:54:08+00:00"
+        "checked_at": "2026-12-25T13:48:44+00:00"
       },
       "body_positions": [],
       "conditions_status": "body_evidence_only",
@@ -6473,8 +7157,8 @@
       "last_seen": "2026-12-08T11:53:15+00:00",
       "detail": {
         "status": "failed",
-        "error": "Redirected outside official article host or to login; authentication not attempted",
-        "checked_at": "2026-12-08T11:54:09+00:00"
+        "error": "Not observed in this batch list window; detail not re-requested",
+        "checked_at": "2026-12-25T13:48:44+00:00"
       },
       "screening": {
         "verdict": "需要人工核实",
@@ -6511,8 +7195,8 @@
       "last_seen": "2026-12-08T11:53:15+00:00",
       "detail": {
         "status": "failed",
-        "error": "Redirected outside official article host or to login; authentication not attempted",
-        "checked_at": "2026-12-08T11:54:11+00:00"
+        "error": "Not observed in this batch list window; detail not re-requested",
+        "checked_at": "2026-12-25T13:48:45+00:00"
       },
       "screening": {
         "verdict": "需要人工核实",
@@ -6549,8 +7233,8 @@
       "last_seen": "2026-12-08T11:53:15+00:00",
       "detail": {
         "status": "failed",
-        "error": "Redirected outside official article host or to login; authentication not attempted",
-        "checked_at": "2026-12-08T11:54:12+00:00"
+        "error": "Not observed in this batch list window; detail not re-requested",
+        "checked_at": "2026-12-25T13:48:45+00:00"
       },
       "screening": {
         "verdict": "需要人工核实",
@@ -6587,8 +7271,8 @@
       "last_seen": "2026-12-08T11:53:15+00:00",
       "detail": {
         "status": "failed",
-        "error": "Redirected outside official article host or to login; authentication not attempted",
-        "checked_at": "2026-12-08T11:54:14+00:00"
+        "error": "Not observed in this batch list window; detail not re-requested",
+        "checked_at": "2026-12-25T13:48:46+00:00"
       },
       "screening": {
         "verdict": "需要人工核实",
@@ -6703,7 +7387,7 @@
       "detail": {
         "status": "failed",
         "error": "Not observed in this batch list window; detail not re-requested",
-        "checked_at": "2026-12-08T11:54:14+00:00"
+        "checked_at": "2026-12-25T13:48:46+00:00"
       },
       "body_positions": [],
       "conditions_status": "body_evidence_only",
@@ -6721,11 +7405,11 @@
       "deadline": null,
       "status": "待核实",
       "first_seen": "2026-11-15T03:56:07+00:00",
-      "last_seen": "2026-12-08T11:53:15+00:00",
+      "last_seen": "2026-12-25T13:47:45+00:00",
       "detail": {
         "status": "failed",
         "error": "Redirected outside official article host or to login; authentication not attempted",
-        "checked_at": "2026-12-08T11:54:15+00:00"
+        "checked_at": "2026-12-25T13:48:49+00:00"
       },
       "screening": {
         "verdict": "需要人工核实",
@@ -6759,11 +7443,11 @@
       "deadline": null,
       "status": "待核实",
       "first_seen": "2026-11-15T03:56:07+00:00",
-      "last_seen": "2026-12-08T11:53:15+00:00",
+      "last_seen": "2026-12-25T13:47:45+00:00",
       "detail": {
         "status": "failed",
         "error": "Redirected outside official article host or to login; authentication not attempted",
-        "checked_at": "2026-12-08T11:54:17+00:00"
+        "checked_at": "2026-12-25T13:48:50+00:00"
       },
       "screening": {
         "verdict": "需要人工核实",
@@ -6797,11 +7481,11 @@
       "deadline": null,
       "status": "待核实",
       "first_seen": "2026-11-15T03:56:07+00:00",
-      "last_seen": "2026-12-08T11:53:15+00:00",
+      "last_seen": "2026-12-25T13:47:45+00:00",
       "detail": {
         "status": "failed",
         "error": "Redirected outside official article host or to login; authentication not attempted",
-        "checked_at": "2026-12-08T11:54:35+00:00"
+        "checked_at": "2026-12-25T13:48:51+00:00"
       },
       "screening": {
         "verdict": "需要人工核实",
@@ -6835,7 +7519,7 @@
       "deadline": "2026-11-15",
       "status": "待核实",
       "first_seen": "2026-11-15T03:56:07+00:00",
-      "last_seen": "2026-12-08T11:53:15+00:00",
+      "last_seen": "2026-12-25T13:47:45+00:00",
       "notice_type": "招聘公告",
       "screening": {
         "verdict": "需要人工核实",
@@ -6902,11 +7586,11 @@
         }
       ],
       "detail": {
-        "run_id": "ba193aed-002d-4a6d-a915-107774f33f99",
+        "run_id": "62e45ca0-1ba3-4572-b6d7-c3371be13a13",
         "status": "ok",
         "url": "https://rsc.zjgsu.edu.cn/2026/1109/c938a234350/page.htm",
         "characters": 511,
-        "checked_at": "2026-12-08T11:54:36+00:00",
+        "checked_at": "2026-12-25T13:48:52+00:00",
         "rule_version": 2
       },
       "body_positions": [],
@@ -6925,7 +7609,7 @@
       "deadline": "2026-10-07",
       "status": "待核实",
       "first_seen": "2026-11-15T03:56:07+00:00",
-      "last_seen": "2026-12-08T11:53:15+00:00",
+      "last_seen": "2026-12-25T13:47:45+00:00",
       "notice_type": "招聘公告",
       "screening": {
         "verdict": "需要人工核实",
@@ -7000,11 +7684,11 @@
         }
       ],
       "detail": {
-        "run_id": "ba193aed-002d-4a6d-a915-107774f33f99",
+        "run_id": "62e45ca0-1ba3-4572-b6d7-c3371be13a13",
         "status": "ok",
         "url": "https://rsc.zjgsu.edu.cn/2026/0928/c938a231988/page.htm",
         "characters": 630,
-        "checked_at": "2026-12-08T11:54:37+00:00",
+        "checked_at": "2026-12-25T13:48:53+00:00",
         "rule_version": 2
       },
       "body_positions": [],
@@ -7023,7 +7707,7 @@
       "deadline": "2026-09-28",
       "status": "待核实",
       "first_seen": "2026-11-15T03:56:07+00:00",
-      "last_seen": "2026-12-08T11:53:15+00:00",
+      "last_seen": "2026-12-25T13:47:45+00:00",
       "notice_type": "招聘公告",
       "screening": {
         "verdict": "需要人工核实",
@@ -7093,11 +7777,11 @@
         }
       ],
       "detail": {
-        "run_id": "ba193aed-002d-4a6d-a915-107774f33f99",
+        "run_id": "62e45ca0-1ba3-4572-b6d7-c3371be13a13",
         "status": "ok",
         "url": "https://rsc.zjgsu.edu.cn/2026/0921/c938a231668/page.htm",
         "characters": 762,
-        "checked_at": "2026-12-08T11:54:38+00:00",
+        "checked_at": "2026-12-25T13:48:54+00:00",
         "rule_version": 2
       },
       "body_positions": [],
@@ -7116,7 +7800,7 @@
       "deadline": "2026-07-31",
       "status": "待核实",
       "first_seen": "2026-11-15T03:56:07+00:00",
-      "last_seen": "2026-12-08T11:53:15+00:00",
+      "last_seen": "2026-12-25T13:47:45+00:00",
       "notice_type": "招聘公告",
       "screening": {
         "verdict": "需要人工核实",
@@ -7167,11 +7851,11 @@
         }
       ],
       "detail": {
-        "run_id": "ba193aed-002d-4a6d-a915-107774f33f99",
+        "run_id": "62e45ca0-1ba3-4572-b6d7-c3371be13a13",
         "status": "ok",
         "url": "https://rsc.zjgsu.edu.cn/2026/0713/c938a227826/page.htm",
         "characters": 932,
-        "checked_at": "2026-12-08T11:54:39+00:00",
+        "checked_at": "2026-12-25T13:48:55+00:00",
         "rule_version": 2
       },
       "body_positions": [],
@@ -7190,7 +7874,7 @@
       "deadline": "2026-06-17",
       "status": "待核实",
       "first_seen": "2026-11-15T03:56:07+00:00",
-      "last_seen": "2026-12-08T11:53:15+00:00",
+      "last_seen": "2026-12-25T13:47:45+00:00",
       "notice_type": "招聘公告",
       "screening": {
         "verdict": "需要人工核实",
@@ -7272,11 +7956,11 @@
         }
       ],
       "detail": {
-        "run_id": "ba193aed-002d-4a6d-a915-107774f33f99",
+        "run_id": "62e45ca0-1ba3-4572-b6d7-c3371be13a13",
         "status": "ok",
         "url": "https://rsc.zjgsu.edu.cn/2026/0609/c938a224144/page.htm",
         "characters": 785,
-        "checked_at": "2026-12-08T11:54:40+00:00",
+        "checked_at": "2026-12-25T13:48:56+00:00",
         "rule_version": 2
       },
       "body_positions": [],
@@ -7378,7 +8062,7 @@
       "detail": {
         "status": "failed",
         "error": "Not observed in this batch list window; detail not re-requested",
-        "checked_at": "2026-12-08T11:54:40+00:00"
+        "checked_at": "2026-12-25T13:48:57+00:00"
       },
       "body_positions": [],
       "conditions_status": "images_require_review",
@@ -7387,16 +8071,66 @@
   ],
   "attachment_failures": [],
   "details_summary": {
-    "ok": 45,
+    "ok": 44,
     "failed": [
       {
-        "id": "828bd561be94c60364d1",
+        "id": "79983197f8fc798dd004",
         "error": "Redirected outside official article host or to login; authentication not attempted",
         "kind": "ValueError"
       },
       {
+        "id": "4317e6967bd7759a1050",
+        "error": "Not observed in this batch list window; detail not re-requested",
+        "kind": "ValueError"
+      },
+      {
+        "id": "601a28f7d5c6842656ac",
+        "error": "Not observed in this batch list window; detail not re-requested",
+        "kind": "ValueError"
+      },
+      {
+        "id": "ac3a84ab36be3658917d",
+        "error": "Not observed in this batch list window; detail not re-requested",
+        "kind": "ValueError"
+      },
+      {
+        "id": "1472245e4f005ad7b914",
+        "error": "Not observed in this batch list window; detail not re-requested",
+        "kind": "ValueError"
+      },
+      {
+        "id": "7caa00b712c2e6afab1b",
+        "error": "Not observed in this batch list window; detail not re-requested",
+        "kind": "ValueError"
+      },
+      {
+        "id": "ca82822ed8e69f726f85",
+        "error": "Not observed in this batch list window; detail not re-requested",
+        "kind": "ValueError"
+      },
+      {
+        "id": "0532b208f37434328da7",
+        "error": "Not observed in this batch list window; detail not re-requested",
+        "kind": "ValueError"
+      },
+      {
+        "id": "828bd561be94c60364d1",
+        "error": "Not observed in this batch list window; detail not re-requested",
+        "kind": "ValueError"
+      },
+      {
         "id": "e6b4168189c2375a559e",
-        "error": "Redirected outside official article host or to login; authentication not attempted",
+        "error": "Not observed in this batch list window; detail not re-requested",
+        "kind": "ValueError"
+      },
+      {
+        "id": "7669aae4fc17bda95767",
+        "error": "Not observed in this batch list window; detail not re-requested",
+        "kind": "ValueError"
+      },
+      {
+        "id": "26f5304ae8b0018de562",
+        "error": "Not observed in this batch list window; detail not re-requested",
         "kind": "ValueError"
       },
       {
@@ -7406,6 +8140,11 @@
       },
       {
         "id": "de7f3ad5a08b38808a9c",
+        "error": "Not observed in this batch list window; detail not re-requested",
+        "kind": "ValueError"
+      },
+      {
+        "id": "b26e8d091a6a17c75fcf",
         "error": "Not observed in this batch list window; detail not re-requested",
         "kind": "ValueError"
       },
@@ -7495,11 +8234,6 @@
         "kind": "ValueError"
       },
       {
-        "id": "b1cfbaa131460c81d7f0",
-        "error": "Source list failed this batch; detail not re-requested, previous evidence is stale",
-        "kind": "ValueError"
-      },
-      {
         "id": "48c594a3fb87b3cfd2cf",
         "error": "Not observed in this batch list window; detail not re-requested",
         "kind": "ValueError"
@@ -7511,22 +8245,22 @@
       },
       {
         "id": "dd50d3be82c8f75732aa",
-        "error": "Redirected outside official article host or to login; authentication not attempted",
+        "error": "Not observed in this batch list window; detail not re-requested",
         "kind": "ValueError"
       },
       {
         "id": "bed51b50975855c3577b",
-        "error": "Redirected outside official article host or to login; authentication not attempted",
+        "error": "Not observed in this batch list window; detail not re-requested",
         "kind": "ValueError"
       },
       {
         "id": "44714b92234621d0ddfc",
-        "error": "Redirected outside official article host or to login; authentication not attempted",
+        "error": "Not observed in this batch list window; detail not re-requested",
         "kind": "ValueError"
       },
       {
         "id": "2025de5506972f93fd20",
-        "error": "Redirected outside official article host or to login; authentication not attempted",
+        "error": "Not observed in this batch list window; detail not re-requested",
         "kind": "ValueError"
       },
       {
@@ -7555,6 +8289,6 @@
         "kind": "ValueError"
       }
     ],
-    "checked_at": "2026-12-08T11:54:41+00:00"
+    "checked_at": "2026-12-25T13:48:57+00:00"
   }
 }

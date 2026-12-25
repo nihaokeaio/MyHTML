@@ -1,9 +1,9 @@
 {
   "schema_version": 1,
-  "run_id": "ba193aed-002d-4a6d-a915-107774f33f99",
-  "updated_at": "2026-12-08T11:53:15+00:00",
-  "previous_run_at": "2026-12-06T02:30:08+00:00",
-  "comparison_date": "2026-12-08",
+  "run_id": "62e45ca0-1ba3-4572-b6d7-c3371be13a13",
+  "updated_at": "2026-12-25T13:47:45+00:00",
+  "previous_run_at": "2026-12-22T12:11:43+00:00",
+  "comparison_date": "2026-12-25",
   "status": "partial_failure",
   "stage_exit_codes": {
     "collect_jobs.py": 1,
@@ -16,33 +16,33 @@
   "deadline_changed_ids": [],
   "hidden_positions": [
     {
+      "id": "d095954ccc26a806602ffb14",
+      "title": "磁性材料博士后",
+      "reason": "不符合已知硬性要求"
+    },
+    {
+      "id": "0bb69220fa4594e6c529cc55",
+      "title": "复合材料专业博士后",
+      "reason": "不符合已知硬性要求"
+    },
+    {
+      "id": "3db2805a90668e83b504122c",
+      "title": "实验AI智能体方向博士后岗位",
+      "reason": "不符合已知硬性要求"
+    },
+    {
+      "id": "d560d2962b14edf7aea630b9",
+      "title": "射线辐照方向博士后",
+      "reason": "不符合已知硬性要求"
+    },
+    {
+      "id": "af6bc3077133efe7ba932164",
+      "title": "量子点配体工程、有机小分子合成、光电器件微纳加工研究方向博士后",
+      "reason": "不符合已知硬性要求"
+    },
+    {
       "id": "c2acd8692fb6d3e9076f03f7",
       "title": "永磁材料方向博士后",
-      "reason": "不符合已知硬性要求"
-    },
-    {
-      "id": "f6a32d4eaac1e9c459fe67a8",
-      "title": "药物制剂材料与技术团队 医用高分子材料与生物功能界面等方向特别研究助理（含博士后）",
-      "reason": "不符合已知硬性要求"
-    },
-    {
-      "id": "d371593b08a9de519c9db894",
-      "title": "药物制剂材料与技术团队 医用高分子材料与生物功能界面等方向高级助理",
-      "reason": "无目标技术方向的岗位证据"
-    },
-    {
-      "id": "5405f9c61c9da2b521a58c6f",
-      "title": "研究生处综合管理岗位",
-      "reason": "无目标技术方向的岗位证据"
-    },
-    {
-      "id": "1132375feb53b4ae87560400",
-      "title": "药物制剂材料与技术团队 抗菌高分子材料与制剂等方向高级助理",
-      "reason": "无目标技术方向的岗位证据"
-    },
-    {
-      "id": "86e0501390883106dd2d08be",
-      "title": "飞行控制方向博士后",
       "reason": "不符合已知硬性要求"
     },
     {
@@ -146,16 +146,6 @@
       "reason": "不符合已知硬性要求"
     },
     {
-      "id": "b0fea803d563e8b87a43daea",
-      "title": "碳/氮化物陶瓷及复合材料+博士后",
-      "reason": "不符合已知硬性要求"
-    },
-    {
-      "id": "592e91a2a33de5a5872d2831",
-      "title": "飞行器气动与CFD仿真方向博士后",
-      "reason": "不符合已知硬性要求"
-    },
-    {
       "id": "d87702ea37bed3b59377cfe8",
       "title": "先进金属结构材料青年人才/助理研究员",
       "reason": "不符合已知硬性要求"
@@ -208,15 +198,10 @@
   ],
   "suppressed_changes": [],
   "health": {
-    "sources_ok": 6,
+    "sources_ok": 7,
     "sources_failed": [
       {
         "source": "zjhrss",
-        "error": "No candidate notices: check page structure, JS redirect or access restriction",
-        "kind": "CollectionError"
-      },
-      {
-        "source": "hikvision_cpp",
         "error": "No candidate notices: check page structure, JS redirect or access restriction",
         "kind": "CollectionError"
       },
@@ -233,13 +218,63 @@
     ],
     "details_failed": [
       {
-        "id": "828bd561be94c60364d1",
+        "id": "79983197f8fc798dd004",
         "error": "Redirected outside official article host or to login; authentication not attempted",
         "kind": "ValueError"
       },
       {
+        "id": "4317e6967bd7759a1050",
+        "error": "Not observed in this batch list window; detail not re-requested",
+        "kind": "ValueError"
+      },
+      {
+        "id": "601a28f7d5c6842656ac",
+        "error": "Not observed in this batch list window; detail not re-requested",
+        "kind": "ValueError"
+      },
+      {
+        "id": "ac3a84ab36be3658917d",
+        "error": "Not observed in this batch list window; detail not re-requested",
+        "kind": "ValueError"
+      },
+      {
+        "id": "1472245e4f005ad7b914",
+        "error": "Not observed in this batch list window; detail not re-requested",
+        "kind": "ValueError"
+      },
+      {
+        "id": "7caa00b712c2e6afab1b",
+        "error": "Not observed in this batch list window; detail not re-requested",
+        "kind": "ValueError"
+      },
+      {
+        "id": "ca82822ed8e69f726f85",
+        "error": "Not observed in this batch list window; detail not re-requested",
+        "kind": "ValueError"
+      },
+      {
+        "id": "0532b208f37434328da7",
+        "error": "Not observed in this batch list window; detail not re-requested",
+        "kind": "ValueError"
+      },
+      {
+        "id": "828bd561be94c60364d1",
+        "error": "Not observed in this batch list window; detail not re-requested",
+        "kind": "ValueError"
+      },
+      {
         "id": "e6b4168189c2375a559e",
-        "error": "Redirected outside official article host or to login; authentication not attempted",
+        "error": "Not observed in this batch list window; detail not re-requested",
+        "kind": "ValueError"
+      },
+      {
+        "id": "7669aae4fc17bda95767",
+        "error": "Not observed in this batch list window; detail not re-requested",
+        "kind": "ValueError"
+      },
+      {
+        "id": "26f5304ae8b0018de562",
+        "error": "Not observed in this batch list window; detail not re-requested",
         "kind": "ValueError"
       },
       {
@@ -249,6 +284,11 @@
       },
       {
         "id": "de7f3ad5a08b38808a9c",
+        "error": "Not observed in this batch list window; detail not re-requested",
+        "kind": "ValueError"
+      },
+      {
+        "id": "b26e8d091a6a17c75fcf",
         "error": "Not observed in this batch list window; detail not re-requested",
         "kind": "ValueError"
       },
@@ -338,11 +378,6 @@
         "kind": "ValueError"
       },
       {
-        "id": "b1cfbaa131460c81d7f0",
-        "error": "Source list failed this batch; detail not re-requested, previous evidence is stale",
-        "kind": "ValueError"
-      },
-      {
         "id": "48c594a3fb87b3cfd2cf",
         "error": "Not observed in this batch list window; detail not re-requested",
         "kind": "ValueError"
@@ -354,22 +389,22 @@
       },
       {
         "id": "dd50d3be82c8f75732aa",
-        "error": "Redirected outside official article host or to login; authentication not attempted",
+        "error": "Not observed in this batch list window; detail not re-requested",
         "kind": "ValueError"
       },
       {
         "id": "bed51b50975855c3577b",
-        "error": "Redirected outside official article host or to login; authentication not attempted",
+        "error": "Not observed in this batch list window; detail not re-requested",
         "kind": "ValueError"
       },
       {
         "id": "44714b92234621d0ddfc",
-        "error": "Redirected outside official article host or to login; authentication not attempted",
+        "error": "Not observed in this batch list window; detail not re-requested",
         "kind": "ValueError"
       },
       {
         "id": "2025de5506972f93fd20",
-        "error": "Redirected outside official article host or to login; authentication not attempted",
+        "error": "Not observed in this batch list window; detail not re-requested",
         "kind": "ValueError"
       },
       {
