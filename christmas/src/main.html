@@ -1,0 +1,112 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="referrer" content="no-referrer">
+<meta name="theme-color" content="#071126">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src data:; media-src blob:; script-src 'unsafe-inline'; style-src 'unsafe-inline'; connect-src 'none';">
+<meta name="description" content="送你一棵星光圣诞树。在镜头前横挥一下让星光散开，再挥一次聚成树。也能轻点屏幕切换。">
+<title>星辰之树 · 星愿圣诞</title>
+<style>
+/*CSS*/
+</style>
+</head>
+<body>
+<canvas id="introCanvas" aria-hidden="true"></canvas>
+<section id="introCaption" aria-label="开场动画"><span>FROM STARDUST TO CHRISTMAS</span><h2>星辰将至</h2><p id="introPhase" role="status">让愿望，穿过这一片星海。</p><div class="intro-track"><i id="introProgress"></i></div></section>
+<button id="skipIntro" class="glass">跳过开场 <span aria-hidden="true">↗</span></button>
+<svg class="symbols" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+ <symbol id="i-camera" viewBox="0 0 24 24"><rect x="2.25" y="5.5" width="13.5" height="13" rx="3"/><path d="m15.9 10 4.6-3a.86.86 0 0 1 1.3.78v8.4a.86.86 0 0 1-1.3.76l-4.6-3Z"/></symbol>
+ <symbol id="i-share" viewBox="0 0 24 24"><path d="M12 15V3m-4.25 4.25L12 3l4.25 4.25M5 10H4v9q0 2 2 2h12q2 0 2-2v-9h-1"/></symbol>
+ <symbol id="i-full" viewBox="0 0 24 24"><path d="M8.4 4H5a1 1 0 0 0-1 1v3.4M15.6 4H19a1 1 0 0 1 1 1v3.4M4 15.6V19a1 1 0 0 0 1 1h3.4M15.6 20H19a1 1 0 0 0 1-1v-3.4"/></symbol>
+ <symbol id="i-exit" viewBox="0 0 24 24"><path d="M4 8.4h3.4a1 1 0 0 0 1-1V4M20 8.4h-3.4a1 1 0 0 1-1-1V4M4 15.6h3.4a1 1 0 0 1 1 1V20M20 15.6h-3.4a1 1 0 0 0-1 1V20"/></symbol>
+ <symbol id="i-sliders" viewBox="0 0 24 24"><path d="M3 7h8m5 0h5M3 17h4m5 0h9"/><circle cx="13.5" cy="7" r="2.5"/><circle cx="9.5" cy="17" r="2.5"/></symbol>
+ <symbol id="i-hand" viewBox="0 0 24 24"><path d="M7.8 13V4.9a1.45 1.45 0 1 1 2.9 0v5-6.61a1.47 1.47 0 0 1 2.94 0v6.5-5.5a1.42 1.42 0 1 1 2.84 0v6.5-3.83a1.43 1.43 0 1 1 2.86 0v8.1c0 4.3-2.54 6.78-6.57 6.78-3.5 0-5.2-1.9-6.77-4.37l-2.9-4.6c-1.14-1.8.95-3.31 2.35-1.94L7.8 13Z"/></symbol>
+ <symbol id="i-pause" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M9.5 8v8m5-8v8"/></symbol>
+ <symbol id="i-move" viewBox="0 0 24 24"><path d="M3 12h18M8 7l-5 5 5 5M16 7l5 5-5 5"/></symbol>
+ <symbol id="i-play" viewBox="0 0 24 24"><path d="M7 5.55a1 1 0 0 1 1.5-.9l11 6.5a1 1 0 0 1 0 1.7l-11 6.5a1 1 0 0 1-1.5-.9Z" fill="currentColor" stroke="none"/></symbol>
+ <symbol id="i-stop" viewBox="0 0 24 24"><rect x="6" y="6" width="12" height="12" rx="1.3" fill="currentColor" stroke="none"/></symbol>
+ <symbol id="i-mouse" viewBox="0 0 24 24"><rect x="5.2" y="2" width="13.6" height="20" rx="6.8"/><path d="M12 6.4v3.3"/></symbol>
+ <symbol id="i-close" viewBox="0 0 24 24"><path d="m6 6 12 12M6 18 18 6"/></symbol>
+ <symbol id="i-reload" viewBox="0 0 24 24"><path d="M4.5 11a7.6 7.6 0 1 1 2.21 6.4M4.5 5v6h6"/></symbol>
+ <symbol id="i-lock" viewBox="0 0 24 24"><rect x="5" y="10" width="14" height="11" rx="2"/><path d="M8.1 10V7a3.9 3.9 0 1 1 7.8 0v3M12 14.4v2.3"/></symbol>
+ <symbol id="i-star" viewBox="-10 -10 20 20"><path fill="currentColor" stroke="none" d="M0-10Q1-1 9 0Q1 1 0 10Q-1 1-9 0Q-1-1 0-10"/></symbol>
+</svg>
+<main id="stage" aria-label="星光粒子圣诞树，点击切换聚散，拖动可旋转">
+  <canvas id="sky"></canvas><canvas id="tree"></canvas><canvas id="fx"></canvas>
+</main>
+<header>
+  <div class="brand">
+   <svg viewBox="0 0 44 50" class="emblem" aria-hidden="true">
+   <path fill="currentColor" d="M23 0Q24 6 29 7Q24 8 23 14Q22 8 17 7Q22 6 23 0"/>
+   <g fill="none" stroke="currentColor" stroke-linecap="round">
+   <path stroke-width="1.6" d="M17 14Q35 17 28 19Q4 25 17 27Q42 31 35 33Q-6 39 11 41Q24 43 33 40M19 46Q23 47 27 46"/>
+   <path stroke-width="1" d="M18 17Q10 19 23 22Q48 27 20 31Q3 34 9 36Q24 41 41 37"/>
+   </g><g fill="currentColor"><circle cx="8" cy="28" r="1.4"/><circle cx="33" cy="20" r="1.25"/><circle cx="3.5" cy="36" r=".9"/></g></svg>
+   <span>星辰之树</span>
+  </div>
+  <nav aria-label="显示与帮助">
+    <button id="replayIntro" class="glass iconbtn" aria-label="重播开场" title="重播开场"><svg class="icon"><use href="#i-reload"/></svg></button>
+    <button id="guideBtn" class="glass guide" aria-label="手势指南"><svg class="icon"><use href="#i-hand"/></svg><span>手势指南</span></button>
+    <button id="shareBtn" class="glass iconbtn" aria-label="微信分享" title="微信分享"><svg class="icon"><use href="#i-share"/></svg></button>
+    <button id="settingsBtn" class="glass iconbtn" aria-label="效果设置" title="效果设置" aria-expanded="false" aria-controls="settings"><svg class="icon"><use href="#i-sliders"/></svg></button>
+    <button id="full" class="glass iconbtn" aria-label="全屏" title="全屏"><svg class="icon"><use href="#i-full"/></svg></button>
+  </nav>
+</header>
+<section class="hero" aria-label="圣诞祝福">
+  <div class="lettering">
+    <h1 lang="en" aria-label="Merry Christmas"><span>Merry</span> <span>Christmas</span></h1>
+    <svg class="comet" viewBox="0 0 408 60" fill="none" aria-hidden="true">
+      <defs><linearGradient id="gold"><stop stop-color="#c98932" stop-opacity="0"/><stop offset=".3" stop-color="#ffcc7b"/><stop offset=".6" stop-color="#ffffd1"/><stop offset="1" stop-color="#f4ab34" stop-opacity=".02"/></linearGradient></defs>
+      <path fill="url(#gold)" d="M.5 49Q132 4 277 28T395 20Q425 57 276 30T.5 49"/>
+      <path stroke="url(#gold)" stroke-width=".64" d="M12 42C116 21 183 11 301 26Q402 38 391 22"/>
+      <use href="#i-star" x="295" y="21" width="18" height="18"/>
+    </svg>
+    <svg class="glint gl1"><use href="#i-star"/></svg><svg class="glint gl2"><use href="#i-star"/></svg><svg class="glint gl3"><use href="#i-star"/></svg><svg class="glint gl4"><use href="#i-star"/></svg>
+  </div>
+  <div class="blessing"><p>愿你心有星河，眼里有光。<br>所念皆如愿，所行皆坦途。</p><p class="wish-close">这个冬天，温暖与你同在。</p></div>
+</section>
+<section class="interaction-panel" aria-label="圣诞树互动与配色">
+  <p id="subtitle">挥动手掌，让星光汇成圣诞树</p>
+  <div class="actions">
+    <button id="camera" class="primary"><svg class="icon"><use href="#i-camera"/></svg><span>开启手势控制</span></button>
+    <button id="demo" class="play"><span class="round"><svg class="icon"><use href="#i-play"/></svg></span><span id="demoTxt">播放演示</span></button>
+  </div>
+  <div class="themes" role="group" aria-label="选择粒子配色">
+   <div id="colors"></div><span id="paletteName" aria-live="polite"></span>
+  </div>
+</section>
+<footer>
+  <div class="hint"><svg class="icon"><use href="#i-mouse"/></svg><span id="dragMsg">拖动旋转</span><i></i><span id="clickMsg">点击聚散</span></div>
+</footer>
+<section id="settings" class="panel" hidden aria-label="效果设置">
+  <div class="bar"><h2>效果设置</h2><button id="reset" class="textbtn">恢复默认</button></div>
+  <label>旋转速度<output id="rateOut">1.0×</output><input id="rate" type="range" min="0" max="30" value="10" step="1"></label>
+  <label>飘雪密度<output id="snowOut">100%</output><input id="snow" type="range" min="0" max="160" step="5" value="100"></label>
+  <label>树身大小<output id="sizeOut">100%</output><input id="size" type="range" min="70" max="118" step="1" value="100"></label>
+</section>
+<dialog id="guide" class="panel">
+ <div class="bar"><h2>手势指南</h2><button id="closeGuide" class="iconbtn" aria-label="关闭指南"><svg class="icon"><use href="#i-close"/></svg></button></div>
+ <p>开启手势控制后，把手放在镜头前，从预览画面的一侧横挥到另一侧。向左、向右都可以，手指并拢也能玩。</p>
+ <div class="moves">
+   <div><svg class="icon"><use href="#i-move"/></svg><b>横挥一下</b><span>星光散开</span></div>
+   <div><svg class="icon"><use href="#i-pause"/></svg><b>稍停片刻</b><span>等待提示</span></div>
+   <div><svg class="icon"><use href="#i-move"/></svg><b>再挥一下</b><span>聚成圣诞树</span></div>
+ </div>
+ <p>看到「横挥成树」或「横挥散开」就能再次挥手。放下手会保持当前效果。若没有反应，请拿稳设备，用半秒左右横挥过整个预览框。</p>
+ <div class="keys">也可以点按画面或按空格切换聚散，左右拖动或按方向键旋转。</div>
+ <div class="privacy"><svg class="icon"><use href="#i-lock"/></svg>画面仅在本机实时处理，不保存、不上传。</div>
+ <button id="understood" class="primary">知道了</button>
+</dialog>
+<dialog id="share" class="panel"><div class="bar"><h2>分享这棵圣诞树</h2><button id="closeShare" class="iconbtn" aria-label="关闭分享"><svg class="icon"><use href="#i-close"/></svg></button></div><p>复制链接，在微信中分享给朋友</p><button id="copy" class="primary">复制分享链接</button><input id="link" aria-label="分享链接" readonly hidden value="%%URL%%"></dialog>
+<aside class="site-credit" aria-label="站点导航与作品署名"><a href="../">‹ 生活地图</a><span>原作 <a href="https://github.com/Escape167velocity/starlight-christmas-tree" target="_blank" rel="noopener noreferrer">Escape167velocity</a></span></aside>
+<div id="preview" class="panel" hidden>
+ <div class="view"><video id="feed" playsinline webkit-playsinline x5-playsinline muted autoplay></video><div class="sweep" aria-hidden="true"><div class="rail"><svg><use href="#i-star"/></svg></div></div></div>
+ <div class="bar"><span id="camStatus" role="status">正在准备</span><button id="calib" aria-label="恢复树形并重置挥手识别" title="重置为圣诞树" class="iconbtn"><svg class="icon"><use href="#i-reload"/></svg></button></div>
+</div>
+<div id="notice" class="panel" role="status" hidden><span></span><button id="dismiss" aria-label="关闭提示" class="iconbtn"><svg class="icon"><use href="#i-close"/></svg></button></div>
+<script>
+/*JS*/
+</script>
+</body></html>
